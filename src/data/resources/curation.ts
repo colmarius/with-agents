@@ -7,6 +7,41 @@ type CatalogCuration = Pick<
 
 export const codingCuration = {
   assessmentsByResourceId: {
+    234: {
+      tier: 'useful',
+      reason:
+        'Gives concrete, transferable examples of turning recurring agent mistakes into framework constraints, lint rules, and verification artifacts; velocity, revert-rate, and performance figures are team-reported, and the close promotes Grok Bot.',
+    },
+    233: {
+      tier: 'context',
+      reason:
+        'Gives a concrete, testable recipe for having agents find implicit state machines and model them in TLA+, and argues for strict linting over abstractions; that material is a minority of a long founder podcast, and bug counts and rewrite timelines are unmeasured claims.',
+    },
+    232: {
+      tier: 'useful',
+      reason:
+        'Adds personal usage data on longer agent runs against flat human attention, plus a concrete end-of-session summary step; the data is informal and from one person, and much of the review argument repeats his earlier talks.',
+    },
+    230: {
+      tier: 'useful',
+      reason:
+        'A compact checklist pairing automatic work intake with automated checks, and planning by the expected cost of rework; the benchmark and study figures are quoted without methods by a speaker with a stake in Factory and the benchmark.',
+    },
+    229: {
+      tier: 'context',
+      reason:
+        "A first-hand account of the failure modes of a large private agent factory, including user overload, token cost, and growing agent notes; it is one person's anecdotes at an unusual spend level, without measured results.",
+    },
+    226: {
+      tier: 'useful',
+      reason:
+        'Shows how tests the agents could not alter, differential runs, and fuzzing let one engineer trust a multi-million-line agent-written compiler, with candid accounts of discarded versions; results are first-party benchmarks without published methods.',
+    },
+    225: {
+      tier: 'context',
+      reason:
+        "Adds the spin-off hiring constraint and a build-instead-of-SaaS argument to Amp's small-team account, but largely repeats How Amp Builds Amp; revenue, profitability, and efficiency claims are first-party and unsupported by figures.",
+    },
     221: {
       tier: 'context',
       reason:
@@ -360,7 +395,7 @@ export const codingCuration = {
     35: {
       tier: 'essential',
       reason:
-        'Connects measurement, property-based testing, bounded agent loops, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company reports are not controlled findings.',
+        'Connects measurement, property-based testing, bounded agent loops, risk-based review and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
     },
     74: {
       tier: 'essential',
@@ -911,6 +946,11 @@ export const cloudCuration = {
 
 export const securityCuration = {
   assessmentsByResourceId: {
+    228: {
+      tier: 'useful',
+      reason:
+        'A policy and organizational view of AI-accelerated offense: patch-induced outages, unpatchable infrastructure, and the gap between well-funded and under-funded defenders; anecdote-driven, with no data or technical controls.',
+    },
     205: {
       tier: 'useful',
       reason:
@@ -1027,6 +1067,36 @@ export const securityCuration = {
 
 export const aiCuration = {
   assessmentsByResourceId: {
+    231: {
+      tier: 'context',
+      reason:
+        "Offers a practitioner's view of AI writing tells and of recording how work was made, extended to visual habits in AI-generated design; the evidence is mainly first-party product material and an unmeasured side-project detector.",
+    },
+    228: {
+      tier: 'context',
+      reason:
+        "Shows AI's security and trust consequences, from automated attacks to deepfake fraud and a lower-trust internet, from a journalist's and investor's perspective rather than a technical one.",
+    },
+    227: {
+      tier: 'useful',
+      reason:
+        "A short, accessible statement of Hinton's current risk priorities with distinctive proposals, such as group-level rewards for agents and paying authors for training data; all of it is opinion and forecast.",
+    },
+    224: {
+      tier: 'context',
+      reason:
+        "A dated snapshot of how AI-financing worries moved markets in one month; its durable financing analysis is thinner than the same channel's debt and Anthropic explainers.",
+    },
+    223: {
+      tier: 'useful',
+      reason:
+        'Maps where two informed forecasters disagree on takeoff odds, pausing, and alignment evidence, with explicit probabilities and reasons; long, speculative, and without speaker labels in the captions.',
+    },
+    222: {
+      tier: 'useful',
+      reason:
+        'A rare inside account of how frontier labs buy human data and RL environments, from pilots and handling-time pricing to exclusivity trade-offs; a short, sponsored vendor interview with unverified figures.',
+    },
     220: {
       tier: 'useful',
       reason:

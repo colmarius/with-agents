@@ -1,5 +1,19 @@
 [
   {
+    "id": 228,
+    "addedDate": "2026-11-30",
+    "primarySection": "governance-compliance",
+    "title": "The ‘Everywhere All At Once’ Cybersecurity Crisis | The Ezra Klein Show",
+    "subtitle": "Nicole Perlroth on AI-automated attacks, patch-driven outages, critical infrastructure, and deepfake fraud",
+    "url": "https://www.youtube.com/watch?v=f1jI38-E0rQ",
+    "description": "Former New York Times cybersecurity reporter Nicole Perlroth and Ezra Klein discuss how AI-automated attacks push organizations to patch faster than their systems can safely absorb. They cover why critical infrastructure and smaller organizations struggle most, how deepfakes make people the easiest way in, and which personal habits still help. The evidence is mostly Perlroth's reporting and unnamed industry anecdotes; incident figures and advisories are her accounts, and her fund has invested in deepfake detection.",
+    "type": "podcast",
+    "source": "The Ezra Klein Show",
+    "date": "2026-11-24",
+    "duration": "56m 57s",
+    "topics": ["safety-permissions"]
+  },
+  {
     "id": 102,
     "addedDate": "2026-09-02",
     "primarySection": "identity-access",

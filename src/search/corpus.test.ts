@@ -163,14 +163,14 @@ test('built corpus covers source-owned summaries, metadata, ranking and catalog 
   );
   assert.equal(
     implications.querySelectorAll('div.scroll-mt-24[id^="resource-"]').length,
-    17,
+    21,
   );
   const { document: allAI } = parseHTML(
     readFileSync('dist/resources/ai/index.html', 'utf8'),
   );
   assert.equal(
     allAI.querySelectorAll('div.scroll-mt-24[id^="resource-"]').length,
-    39,
+    45,
   );
   for (const document of [implications, allAI]) {
     assert.deepEqual(
@@ -338,6 +338,7 @@ test('built corpus covers source-owned summaries, metadata, ranking and catalog 
       '/summaries/coding-with-agents/dhhs-new-way-of-writing-code',
       '/summaries/coding-with-agents/fireship/dhh-has-gone-completely-off-the-rails',
       '/summaries/coding-with-agents/rails-world-2026-opening-keynote-dhh',
+      '/summaries/coding-with-agents/tobi-lutke-founders-are-irreplaceable-david-senra',
     ],
   );
   const oauth = summarySources.find(({ url }) =>

@@ -1,5 +1,126 @@
 [
   {
+    "id": 234,
+    "addedDate": "2026-11-30",
+    "primarySection": "reliability",
+    "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
+    "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+    "description": "Lauren Tan argues that each correction to an agent should become code, a lint rule, or a check rather than another AGENTS.md line, because agents copy whatever patterns the codebase shows them. Her Grok Bot examples include banning useEffect in product code, lint-enforced Electron main/renderer separation, removing most comments that let agents justify workarounds, and review based on runtime, TLA+, Lean, and property-based verification evidence. First-party account with team-reported PR counts, revert rate, and performance gains; ends with a product pitch.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-14",
+    "duration": "17m 31s",
+    "topics": [
+      "architecture-maintainability",
+      "review-verification",
+      "tools-harnesses"
+    ]
+  },
+  {
+    "id": 233,
+    "addedDate": "2026-11-30",
+    "primarySection": "reliability",
+    "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
+    "subtitle": "Verification engineering, implicit state machines, linter rules, and agent factories",
+    "url": "https://www.youtube.com/watch?v=w0oOxs0WKNk",
+    "description": "Between discussions of Jensen Huang's departure from Nvidia and the case for founders, Tobi Lütke describes how Shopify engineers with agents. He argues for ambitious problem-first prompting, automated verification over human review, strict linter rules over abstractions, and having agents find implicit state machines and model them in TLA+. Shopify's bug counts, merge rates, and costs are Lütke's first-party account without measurements, and his rewrite timelines are forecasts.",
+    "type": "podcast",
+    "source": "David Senra",
+    "date": "2026-11-22",
+    "duration": "1h 9m 43s",
+    "topics": [
+      "review-verification",
+      "architecture-maintainability",
+      "prompting-orchestration"
+    ]
+  },
+  {
+    "id": 232,
+    "addedDate": "2026-11-30",
+    "primarySection": "workflows",
+    "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
+    "subtitle": "Armin Ronacher on human attention, end-of-session summaries, shared standards, and durable agents",
+    "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8",
+    "description": "Armin Ronacher uses data from his own Pi sessions to show agents running much longer with fewer corrections while the harness stayed unchanged, and human attention staying flat. He asks agents for an executive summary and HTML explanation before verification, warns that cheap reimplementation weakens shared formats and upstream collaboration, and argues for durable, suspendable agents and code mode with cheap classifiers. The data is personal and informal, and Earendil builds Pi.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-22",
+    "duration": "19m 56s",
+    "topics": [
+      "review-verification",
+      "architecture-maintainability",
+      "tools-harnesses",
+      "open-source-ecosystem"
+    ]
+  },
+  {
+    "id": 230,
+    "addedDate": "2026-11-30",
+    "primarySection": "reliability",
+    "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
+    "subtitle": "Dex Horthy on forward and back pressure, expected-pain planning, and the Anti-Slop Manifesto",
+    "url": "https://www.youtube.com/watch?v=-NFMsM2y0Vk",
+    "description": "Dex Horthy, whose company HumanLayer is now part of Factory, treats a software factory as ordinary engineering with an agent doing the build step. He pairs automatic work intake with automated checks, plans according to how likely and costly rework is, and argues that teams cannot buy verification of their own code. He cites SlopCodeBench, a benchmark he helped research, on models extending codebases over time, and introduces the Anti-Slop Manifesto. Scores and the Faros study are quoted without methods.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-23",
+    "duration": "20m 24s",
+    "topics": [
+      "review-verification",
+      "architecture-maintainability",
+      "prompting-orchestration",
+      "collaboration-teams"
+    ]
+  },
+  {
+    "id": 229,
+    "addedDate": "2026-11-30",
+    "primarySection": "agent-systems",
+    "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
+    "subtitle": "Steve Yegge's operating report from a private multi-agent factory",
+    "url": "https://www.youtube.com/watch?v=SRhXgeNluIk",
+    "description": "Steve Yegge reports on running Wheelhouse, a private factory of about 50 agents that builds his long-running text game. He covers a factory shipping more features than players could absorb, token cost as the main limit, routing and observing work with Beads, pruning append-only agent notes, and agents over-restricting themselves after harsh feedback. Figures are his own estimates, and his explanations of model behavior and 'model welfare' are untested hypotheses.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-24",
+    "duration": "21m 22s",
+    "topics": ["prompting-orchestration", "context-memory", "business-adoption"]
+  },
+  {
+    "id": 226,
+    "addedDate": "2026-11-30",
+    "primarySection": "reliability",
+    "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
+    "url": "https://www.youtube.com/watch?v=TvsF67C2F54",
+    "description": "Bun creator Jarred Sumner explains how agents built an ahead-of-time compiler for Bun through five rewrites in about a month, with verification deciding the approach: test suites that predate the project, identical behavior across JIT, AOT, and type-stripped runs, fuzzing, and hourly metric scorecards. He also covers batch-writing with 140 agents, long-lived subagents, and steering against agents that talk themselves out of ambitious ideas. First-party account; memory, startup, and benchmark figures are unpublished, and the compiler was in internal dogfooding and canary at the time.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-24",
+    "duration": "22m 29s",
+    "topics": [
+      "review-verification",
+      "prompting-orchestration",
+      "architecture-maintainability"
+    ]
+  },
+  {
+    "id": 225,
+    "addedDate": "2026-11-30",
+    "primarySection": "teams-ecosystem",
+    "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
+    "url": "https://www.youtube.com/watch?v=Xyb1Bn_L2U4",
+    "description": "Quinn Slack describes how a spin-off that barred hiring for a year kept Amp at 21 people and pushed the team to work through agent threads: no task tracker or mandatory pull-request review, small frequent pushes with shadow systems, bug reports that reach every affected user, and a self-built CRM in place of SaaS. He argues that shared ownership and blurred roles replace product managers and sales teams. First-party account by Amp's co-founder; the $100M+ ARR, profitability, and 40–50x efficiency claims come without figures or methods.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-25",
+    "duration": "18m 1s",
+    "topics": [
+      "collaboration-teams",
+      "business-adoption",
+      "review-verification"
+    ]
+  },
+  {
     "id": 221,
     "addedDate": "2026-11-14",
     "primarySection": "teams-ecosystem",
@@ -1116,7 +1237,7 @@
     "title": "ZiP — Salvatore Sanfilippo & Enkk",
     "subtitle": "AI capabilities, evaluation, local models, and social implications",
     "url": "https://www.youtube.com/playlist?list=PLNYj5B1tjzls",
-    "description": "A combined episode guide to Salvatore Sanfilippo and Enkk's Italian-language conversations across both channels: coding-model workflows, local inference, AI safety, interpretability, text watermarking, AGI labels, and evaluation through useful work. The guide records summary coverage because the hosts' separate YouTube playlists are incomplete. Opinions, proposals, and project anecdotes are not controlled evaluation results.",
+    "description": "A combined episode guide to Salvatore Sanfilippo and Enkk's Italian-language conversations across both channels: coding-model workflows, local inference, AI safety, interpretability, text watermarking, AGI labels, evaluation through useful work, training-environment and self-improvement risks, and AI-assisted cyberattacks. The guide records summary coverage because the hosts' separate YouTube playlists are incomplete. Opinions, proposals, and project anecdotes are not controlled evaluation results.",
     "type": "playlist",
     "source": "Salvatore Sanfilippo & Enkk",
     "date": "2026-09-08",
@@ -1941,12 +2062,12 @@
     "id": 35,
     "primarySection": "reliability",
     "title": "The Pragmatic Engineer — selected conversations",
-    "subtitle": "Twenty-one curated conversations on agent workflows, developer platforms, engineering leadership, resilient systems, and software quality",
+    "subtitle": "Twenty-four curated conversations on agent workflows, software factories, developer platforms, engineering leadership, resilient systems, and software quality",
     "url": "https://www.youtube.com/playlist?list=PLzwJJv8h-iciW53inSOkQA4mkG8TuQAUh",
-    "description": "A manually reviewed selection of Pragmatic Engineer conversations with Will Larson, Uday Kiran Medisetty, Sam Newman, Maggie Appleton, Matt Pocock, Tibo Sottiaux, Martin Fowler, Dex Horthy, Boris Cherny, Mario Zechner and Armin Ronacher, Laura Tacho, Hillel Wayne, Mitchell Hashimoto, Kent Beck, Peter Steinberger, Grady Booch, Steve Yegge, DHH, Dax Raad, Charity Majors, and Addy Osmani. Topics include engineering management and careers, developer platforms, resilient distributed systems, design prototyping, reusable skills, agent workflows, context and harness design, TDD and verification, architecture, measurement, accountability, and open-source governance. Practitioner observations, product-team claims, and forecasts are not controlled findings.",
+    "description": "A manually reviewed selection of Pragmatic Engineer conversations with Katelyn Lesse, Harjot Gill, Satya Nadella, Will Larson, Uday Kiran Medisetty, Sam Newman, Maggie Appleton, Matt Pocock, Tibo Sottiaux, Martin Fowler, Dex Horthy, Boris Cherny, Mario Zechner and Armin Ronacher, Laura Tacho, Hillel Wayne, Mitchell Hashimoto, Kent Beck, Peter Steinberger, Grady Booch, Steve Yegge, DHH, Dax Raad, Charity Majors, and Addy Osmani. Topics include software factories and risk-based review, engineering management and careers, developer platforms, resilient distributed systems, design prototyping, reusable skills, agent workflows, context and harness design, TDD and verification, architecture, measurement, accountability, and open-source governance. Practitioner observations, product-team and vendor claims, and forecasts are not controlled findings.",
     "type": "playlist",
     "source": "The Pragmatic Engineer",
-    "date": "2026-10-21",
+    "date": "2026-11-25",
     "topics": [
       "prompting-orchestration",
       "collaboration-teams",
@@ -2148,7 +2269,7 @@
     "primarySection": "agent-systems",
     "title": "Raising an Agent Season 2 - Series",
     "url": "https://ampcode.com/podcast",
-    "description": "The second season of Amp's documentary podcast follows the team's move from locally managed coding agents to remote-controllable, parallel agents running in isolated environments. The first seven episodes cover Amp Neo, ephemeral orbs, verification, production feedback loops, 'jellyware,' software economics, workflow evaluations, operational reliability, and the changing role of personal computers. Later episodes examine broader agent responsibilities, token budgets, specialized runners, team coordination, and feature-flagged releases. Episode 7 connects architectural iteration and direct customer contact with quality culture, behavior-based verification, and the failure costs of shipping without mandatory code review.",
+    "description": "The second season of Amp's documentary podcast follows the team's move from locally managed coding agents to remote-controllable, parallel agents running in isolated environments. The first seven episodes cover Amp Neo, ephemeral orbs, verification, production feedback loops, 'jellyware,' software economics, workflow evaluations, operational reliability, and the changing role of personal computers. Later episodes examine broader agent responsibilities, token budgets, specialized runners, team coordination, and feature-flagged releases. Episode 7 connects architectural iteration and direct customer contact with quality culture, behavior-based verification, and the failure costs of shipping without mandatory code review. Episode 8 argues that feature lists lose value once agents make features cheap, and covers Spaces, Boxes for small agent-maintained internal apps, agent-assisted API migrations, and a permissions conflict that agents did not prevent.",
     "type": "playlist",
     "source": "Amp, Inc.",
     "date": "2026-07-17",
