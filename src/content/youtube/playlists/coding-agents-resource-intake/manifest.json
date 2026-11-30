@@ -210,16 +210,8 @@
       "available": true
     },
     {
-      "videoId": "bR2sb-QinFg",
-      "position": 26,
-      "title": "What's Going On With Markets?",
-      "publishedAt": "2026-11-27T17:00:20Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "TWP1c_m1Wpg",
-      "position": 27,
+      "position": 26,
       "title": "Your Design Looks AI Generated. Here's How Kevin Cannon (Superhuman) Can Tell.",
       "publishedAt": "2026-11-23T01:38:44Z",
       "privacyStatus": "public",
@@ -227,7 +219,7 @@
     },
     {
       "videoId": "f1jI38-E0rQ",
-      "position": 28,
+      "position": 27,
       "title": "The ‘Everywhere All At Once’ Cybersecurity Crisis | The Ezra Klein Show",
       "publishedAt": "2026-11-24T16:00:37Z",
       "privacyStatus": "public",
@@ -235,7 +227,7 @@
     },
     {
       "videoId": "-NFMsM2y0Vk",
-      "position": 29,
+      "position": 28,
       "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
       "publishedAt": "2026-11-23T20:00:40Z",
       "privacyStatus": "public",
@@ -243,7 +235,7 @@
     },
     {
       "videoId": "w0oOxs0WKNk",
-      "position": 30,
+      "position": 29,
       "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
       "publishedAt": "2026-11-22T13:00:05Z",
       "privacyStatus": "public",
@@ -251,7 +243,7 @@
     },
     {
       "videoId": "L8HdlknRkA4",
-      "position": 31,
+      "position": 30,
       "title": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
       "publishedAt": "2026-11-24T18:00:35Z",
       "privacyStatus": "public",
@@ -259,23 +251,15 @@
     },
     {
       "videoId": "O_zcc6Xl12g",
-      "position": 32,
+      "position": 31,
       "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
       "publishedAt": "2026-11-14T18:30:09Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "Xyb1Bn_L2U4",
-      "position": 33,
-      "title": "How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp",
-      "publishedAt": "2026-11-25T14:00:31Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "TbKkN1cesTo",
-      "position": 34,
+      "position": 32,
       "title": "An honest conversation about what's happening in AI",
       "publishedAt": "2026-11-27T18:33:23Z",
       "privacyStatus": "public",
@@ -283,7 +267,7 @@
     },
     {
       "videoId": "0NE89Nzfk20",
-      "position": 35,
+      "position": 33,
       "title": "Software engineering after code becomes cheap with Satya Nadella",
       "publishedAt": "2026-11-16T13:26:00Z",
       "privacyStatus": "public",
@@ -291,7 +275,7 @@
     },
     {
       "videoId": "lCtMq8jegvo",
-      "position": 36,
+      "position": 34,
       "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
       "publishedAt": "2026-11-28T03:18:18Z",
       "privacyStatus": "public",
@@ -299,7 +283,7 @@
     },
     {
       "videoId": "4Cjb7691GJ8",
-      "position": 37,
+      "position": 35,
       "title": "Software factories and code reviews with Harjot Gill",
       "publishedAt": "2026-11-18T18:03:02Z",
       "privacyStatus": "public",
@@ -307,7 +291,7 @@
     },
     {
       "videoId": "TvsF67C2F54",
-      "position": 38,
+      "position": 36,
       "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
       "publishedAt": "2026-11-24T20:00:04Z",
       "privacyStatus": "public",
