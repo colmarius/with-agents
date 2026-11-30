@@ -2,28 +2,28 @@
   "playlistId": "PLfSdLxXHrKiSAoUBh0IHubmbW9NOvgaVP",
   "entries": [
     {
-      "videoId": "pRXMqm5bMFk",
+      "videoId": "EsNvJrkgAr4",
       "position": 0,
-      "title": "The Impossible Speed of Elon Musk -  Ex-Tesla President",
+      "title": "Nobody Thinks Like Jeff Bezos - Ex-Amazon Board Member",
+      "publishedAt": "2026-11-24T11:00:12Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "pRXMqm5bMFk",
+      "position": 1,
+      "title": "Elon Operates at Impossible Speed - Ex-Tesla President",
       "publishedAt": "2026-11-10T11:00:09Z",
       "privacyStatus": "public",
       "available": true
     },
     {
       "videoId": "w_p-68aRdmc",
-      "position": 1,
+      "position": 2,
       "title": "No.1 Flow Expert: How to Go From Zero Focus to Flow State",
       "publishedAt": "2026-10-27T10:00:35Z",
       "privacyStatus": "public",
       "available": true
-    },
-    {
-      "videoId": "w_fPB1TSWRQ",
-      "position": 2,
-      "title": "Private video",
-      "privacyStatus": "private",
-      "available": false,
-      "unavailableReason": "private"
     },
     {
       "videoId": "xr7tUPuc7xA",

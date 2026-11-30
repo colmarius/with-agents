@@ -178,16 +178,8 @@
       "available": true
     },
     {
-      "videoId": "hwnNXRKO2Oo",
-      "position": 22,
-      "title": "Deleted video",
-      "privacyStatus": "privacyStatusUnspecified",
-      "available": false,
-      "unavailableReason": "deleted"
-    },
-    {
       "videoId": "HLXR5evAXmE",
-      "position": 23,
+      "position": 22,
       "title": "Building Europe's largest Voice AI Startup | Neil Zeghidour (CEO & Co-founder of Gradium.ai)",
       "publishedAt": "2026-10-19T15:35:24Z",
       "privacyStatus": "public",
@@ -195,7 +187,7 @@
     },
     {
       "videoId": "dJBOrDIm6T0",
-      "position": 24,
+      "position": 23,
       "title": "Netlify CTO on future of agentic coding | Dana Lawson",
       "publishedAt": "2026-10-22T19:22:06Z",
       "privacyStatus": "public",
@@ -203,7 +195,7 @@
     },
     {
       "videoId": "D_or7cP7-Nw",
-      "position": 25,
+      "position": 24,
       "title": "Will AI Agents Change Programming Languages?",
       "publishedAt": "2026-11-05T15:49:54Z",
       "privacyStatus": "public",
