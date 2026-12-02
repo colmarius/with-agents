@@ -42,6 +42,20 @@ export const publicSourceExceptions = [
   },
   {
     kind: 'video',
+    id: 'QobBTNIIX04',
+    path: 'src/content/summaries/coding-with-agents/antirez-staying-in-the-flow.md',
+    reason:
+      'Existing standalone summary backed by its matching full Italian auto-generated transcript. Membership in Antirez’s Coding with AI editorial guide does not convert it into a collection child or imply source-library review.',
+  },
+  {
+    kind: 'video',
+    id: 'QobBTNIIX04',
+    path: 'src/data/resources/coding-with-agents.json',
+    reason:
+      'Resource 172 retains its existing standalone summary and full Italian auto-generated transcript; Antirez’s Coding with AI playlist is an editorial guide, not a consolidated collection.',
+  },
+  {
+    kind: 'video',
     id: '-czzyDaV9PA',
     path: 'src/content/summaries/coding-with-agents/syntax-weekly-pi-radius-agent-workflows.md',
     reason:
