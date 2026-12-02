@@ -4,7 +4,7 @@ title: "The Home Repo Pattern: Run agents across ALL your repos"
 resourceId: 74
 date: "2026-11-12"
 collection: "matt-pocock-agent-skills"
-order: 2
+order: 3
 videoId: "hWe-j78vNpc"
 ---
 

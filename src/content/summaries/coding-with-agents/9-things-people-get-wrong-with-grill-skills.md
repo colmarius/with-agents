@@ -4,7 +4,7 @@ title: "9 Things People Get Wrong With My /grill-* skills"
 resourceId: 74
 date: "2026-05-25"
 collection: "matt-pocock-agent-skills"
-order: 9
+order: 10
 videoId: "UzMNBN6xLLA"
 ---
 
