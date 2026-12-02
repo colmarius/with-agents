@@ -30,17 +30,17 @@ coveredVideoIds:
   - oNhkt0kKWA8
   - mKriLwS6Kek
   - ohAjXWjY8Nk
+  - r7KH74DtMnM
 ---
 
 ## Coverage
 
-- Manifest: 37 entries representing 37 unique video IDs; 36 available entries and one deleted entry.
-- Captured: 28 manifest entries representing 28 unique source-language transcript and summary pairs.
-- Summaries: 28 unique summaries.
-- Incorporated: all 28 summaries and all 28 summarized manifest entries.
+- Manifest: 39 entries representing 39 unique video IDs; all 39 available.
+- Captured: 29 manifest entries representing 29 unique source-language transcript and summary pairs.
+- Summaries: 29 unique summaries.
+- Incorporated: all 29 summaries and all 29 summarized manifest entries.
 - Unavailable-recorded video IDs without source-library summaries: `H5cvtoSxdxI`, `D1_wPWzNkJ4`, `rCIZflYEpEk`, `qipoQGqMCp0`, `_pLlet9Jrzc`, `b7E-4jBPUec`, `v0WVsLQo3-k`, and `9h-Way-APlM`. A transcript-provider failure does not establish deletion. Existing standalone public transcripts and summaries for `v0WVsLQo3-k` and `9h-Way-APlM` remain separate from this source-library synthesis.
-- Deleted entry without a transcript or summary: `3mbcL-GHHAQ`.
-- Pending video IDs: none.
+- Pending video IDs: `wDinQnn9mUw` and `QobBTNIIX04`, neither captured nor summarized in this source library. An existing standalone public transcript and summary for `QobBTNIIX04` remain separate from this source-library synthesis.
 
 ## Current Thesis
 
@@ -66,12 +66,14 @@ coveredVideoIds:
 - Sanfilippo proposes reciprocal review between strong models as a way to challenge omissions and confident mistakes, but the motivating incident also shows that behavioral evidence and human challenge—not another fluent answer alone—caused reconsideration ([summary](../../videos/WoaulxVqUUA/summary.md)).
 - Sanfilippo presents related implementations, compact reference programs, project instructions, and checked specifications as a reusable culture from which agents can transfer architecture and optimization patterns without treating repository search as understanding ([summary](../../videos/0buzDrn0aIY/summary.md), [summary](../../videos/1HTtYNaCtcM/summary.md), [summary](../../videos/c95W__muKyI/summary.md)).
 - Editorial: The local-agent reports suggest adapting tools to model and environment: persistent prefix caches, canonicalized requests, minimal agents for slower models, explicit progress feedback, and tighter sandboxes for smaller or less-aligned models ([summary](../../videos/uxAhuNPSBuE/summary.md), [summary](../../videos/Yajmt1CeiHg/summary.md), [summary](../../videos/2Jn6Z2nr-44/summary.md)).
+- Sanfilippo proposes a second, read-only chat on the same project to rebuild the developer's mental model while the main agent works. He keeps comprehension questions out of the working session to preserve its context and avoid stopping the agent, defines the chat's role and explanation style in a skill, and says a cheaper model is usually adequate for explaining existing code. He reports a large personal difference, not a measured one ([summary](../../videos/r7KH74DtMnM/summary.md)).
 - Sanfilippo identifies developer attention and wellbeing as system constraints: parallel unattended runs can create monitoring anxiety, fragmented context, chronic fatigue, and less understanding even when nominal implementation throughput rises ([summary](../../videos/id9QG-mQSOo/summary.md), [summary](../../videos/l6lxgYeVZqs/summary.md)).
 
 ## Revisions and Tensions
 
 - Editorial: Sanfilippo's distinction between implementation effort and conceptual invention is useful for locating human responsibility, but the categories overlap: implementation can expose constraints, create new ideas, and determine whether an architecture is viable. The historical and first-person examples illustrate his thesis without measuring the contribution of either side ([summary](../../videos/Ye6UFH2LfXU/summary.md)).
 - Editorial: The move away from line-by-line review increases leverage but also removes one route to understanding and defect discovery. Behavioral QA, architecture review, and agent explanations must compensate, yet model-generated explanations and tests are not independent evidence ([summary](../../videos/XZZ_ddBvELc/summary.md), [summary](../../videos/SiOadQFUx2k/summary.md), [summary](../../videos/jaB2cor6zWI/summary.md)).
+- Editorial: The read-only explanation chat (2026-10-31) answers the loss of a working model described on 2026-02-17 (id9QG-mQSOo [00:02:14]-[00:03:10]) and the 2026-07-13 advice to ask the agent how components work (XZZ_ddBvELc [00:02:51]-[00:03:55]) with more model output. It can rebuild understanding and keep waiting time inside one project, but an explanation from the same or a cheaper model is not independent evidence of how the code behaves ([summary](../../videos/r7KH74DtMnM/summary.md), [summary](../../videos/XZZ_ddBvELc/summary.md), [summary](../../videos/id9QG-mQSOo/summary.md)).
 - Editorial: Agent acceleration can make programming more exploratory and preserve manual work for invention, learning, or aesthetics, while also encouraging overproduction, fragmented attention, and chronic supervision fatigue ([summary](../../videos/1HTtYNaCtcM/summary.md), [summary](../../videos/WiJ2SaI-BtY/summary.md), [summary](../../videos/id9QG-mQSOo/summary.md)).
 - Editorial: Informal comparisons split interaction agility from hard-problem reliability: Claude Code is reported as faster and easier to direct, Codex as more persistent or dependable on difficult systems problems, and Fable as potentially stronger but costly and opaque during long turns ([summary](../../videos/sMl3V0vjvjE/summary.md), [summary](../../videos/WoaulxVqUUA/summary.md), [summary](../../videos/ro9ZPPoajJg/summary.md)).
 - Editorial: Several summaries describe smaller and open-weight models as useful for bounded local tasks, yet exact structural tests and real optimization work still show material gaps from larger or frontier systems. Scale, training, quantization, harness, and task selection remain confounded ([summary](../../videos/NDBQq_NzxiE/summary.md), [summary](../../videos/Yy7pRTHbbf4/summary.md), [summary](../../videos/sJ5E7P1i5b8/summary.md), [summary](../../videos/oNhkt0kKWA8/summary.md), [summary](../../videos/N-iwRfCFbHE/summary.md)).

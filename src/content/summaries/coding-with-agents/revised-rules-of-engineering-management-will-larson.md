@@ -4,7 +4,7 @@ title: "The revised rules of engineering management with Will Larson"
 resourceId: 35
 date: "2026-10-21"
 collection: "pragmatic-engineer-selected-conversations"
-order: 4
+order: 5
 videoId: "Prl858_AovM"
 ---
 

@@ -395,12 +395,12 @@ export const codingCuration = {
     35: {
       tier: 'essential',
       reason:
-        'Connects measurement, property-based testing, bounded agent loops, risk-based review and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
+        'Connects measurement, property-based testing and fault-injection workloads, bounded agent loops, risk-based review and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
     },
     74: {
       tier: 'essential',
       reason:
-        'Connects shared multi-repository setup and repository-aware skills with deliberate planning, review, and engineering workflows; demonstrations are practitioner evidence, not controlled comparisons.',
+        'Connects shared multi-repository setup and repository-aware skills with deliberate planning, review, and engineering workflows, including one end-to-end feature build; demonstrations are practitioner evidence, not controlled comparisons.',
     },
     77: {
       tier: 'essential',

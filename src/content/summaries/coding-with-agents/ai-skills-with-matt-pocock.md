@@ -4,7 +4,7 @@ title: "AI Skills with Matt Pocock"
 resourceId: 35
 date: "2026-09-17"
 collection: "pragmatic-engineer-selected-conversations"
-order: 8
+order: 9
 videoId: "4DhcSPkEbwI"
 ---
 

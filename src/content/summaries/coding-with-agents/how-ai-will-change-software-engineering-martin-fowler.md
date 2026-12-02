@@ -4,7 +4,7 @@ title: "How AI will change software engineering – with Martin Fowler"
 resourceId: 35
 date: "2025-11-19"
 collection: "pragmatic-engineer-selected-conversations"
-order: 10
+order: 11
 videoId: "CQmI4XKTa0U"
 ---
 

@@ -4,7 +4,7 @@ title: "/wayfinder: Nothing is too big to plan anymore"
 resourceId: 74
 date: "2026-07-30"
 collection: "matt-pocock-agent-skills"
-order: 4
+order: 5
 videoId: "F3lL98Pj90o"
 ---
 

@@ -4,7 +4,7 @@ title: "Formal methods with Hillel Wayne"
 resourceId: 35
 date: "2026-07-29"
 collection: "pragmatic-engineer-selected-conversations"
-order: 15
+order: 16
 videoId: "KSkcgIYQy0U"
 ---
 
