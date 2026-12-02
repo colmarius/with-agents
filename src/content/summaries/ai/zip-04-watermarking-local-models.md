@@ -34,7 +34,7 @@ Enkk and Salvatore Sanfilippo connect three questions: what a text watermark can
 
 ### ZiP episode guide
 
-This site's combined series has transcript-backed summaries for episodes 1–5, the five episodes found in the September 14, 2026 check, and for episode 7, added on November 30, 2026. Episode 6 does not have a summary yet. The hosts alternate channels, and neither [Enkk's playlist](https://www.youtube.com/playlist?list=PLNYj5B1tjzls) nor [Sanfilippo's playlist](https://www.youtube.com/playlist?list=PLUxl0pxM2E-w) contains every episode. Episode 3 was absent from both checked playlists and is included here from its individual video.
+This site's combined series has transcript-backed summaries for episodes 1–7: episodes 1–5 from the September 14, 2026 check, episode 7 added on November 30, 2026, and episode 6 added on December 2, 2026. The hosts alternate channels, and neither [Enkk's playlist](https://www.youtube.com/playlist?list=PLNYj5B1tjzls) nor [Sanfilippo's playlist](https://www.youtube.com/playlist?list=PLUxl0pxM2E-w) contains every episode. Episode 3 was absent from both checked playlists and is included here from its individual video.
 
 Episode summaries, in release order:
 
@@ -43,6 +43,7 @@ Episode summaries, in release order:
 - [Episode 3 — Sviluppo AI responsabile, Kimi K3, DS4 Flash e la frontiera a fette](/summaries/ai/zip-03-responsible-ai-local-inference) — August 2, 2026.
 - Episode 4 — Watermarking, l'odio per l'AI e modelli locali senza censura — August 24, 2026; this page.
 - [Episode 5 — AGI, benchmark e altri spinosissimi problemi](/summaries/coding-with-agents/antirez-zip-5-agi-benchmarks) — September 8, 2026.
+- [Episode 6 — In missione per capire l'AI con il neurobiologo Giorgio Gilestro](/summaries/ai/zip-06-giorgio-gilestro-neurobiology) — October 15, 2026.
 - [Episode 7 — la programmazione è risolta, la safety... no](/summaries/ai/zip-07-programming-solved-safety-not) — November 26, 2026.
 
 [Watch episode 4 on YouTube](https://www.youtube.com/watch?v=xCBEDnPKtBI).
