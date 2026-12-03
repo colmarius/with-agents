@@ -1,5 +1,22 @@
 [
   {
+    "id": 235,
+    "addedDate": "2026-12-03",
+    "primarySection": "agent-systems",
+    "title": "Parallel Browser Automation with Isolated Browser Forks",
+    "subtitle": "Browser profiles and shared website accounts in parallel agent workflows",
+    "url": "https://cloudbrowser.tv/blog/parallel-browsers",
+    "description": "Cloudbrowser describes pausing a prepared Chrome profile and forking one browser per worker. Forks copy saved browser data and write to separate profiles. Workers with the same website login can still change the same remote records, so the guide recommends partitioning assignments and reconciling confirmation IDs. The fork behavior is a first-party product example.",
+    "type": "article",
+    "source": "Cloudbrowser",
+    "date": "2026-11-05",
+    "topics": [
+      "prompting-orchestration",
+      "context-memory",
+      "safety-permissions"
+    ]
+  },
+  {
     "id": 234,
     "addedDate": "2026-11-30",
     "primarySection": "reliability",

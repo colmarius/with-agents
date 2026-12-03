@@ -7,6 +7,11 @@ type CatalogCuration = Pick<
 
 export const codingCuration = {
   assessmentsByResourceId: {
+    235: {
+      tier: 'useful',
+      reason:
+        'Explains why separate browser profiles can still write to the same service account and gives agents a concrete way to divide work and check results.',
+    },
     234: {
       tier: 'useful',
       reason:
