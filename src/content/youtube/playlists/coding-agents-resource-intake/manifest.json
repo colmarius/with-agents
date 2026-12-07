@@ -296,6 +296,46 @@
       "publishedAt": "2026-11-24T20:00:04Z",
       "privacyStatus": "public",
       "available": true
+    },
+    {
+      "videoId": "rF50NzSIpik",
+      "position": 37,
+      "title": "Why the Ghostty Creator Stopped Using Ghostty | Mitchell Hashimoto",
+      "publishedAt": "2026-12-02T20:07:53Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Zo4hSRXD1Ww",
+      "position": 38,
+      "title": "Closing the Agentic Loop — Kent C. Dodds",
+      "publishedAt": "2026-12-02T20:00:22Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "wFj0jbgSJmU",
+      "position": 39,
+      "title": "How Ramp builds with AI",
+      "publishedAt": "2026-12-02T16:54:43Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "jluFLznjXSo",
+      "position": 40,
+      "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "publishedAt": "2026-12-05T00:00:29Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "OU0iA4Xo3Xw",
+      "position": 41,
+      "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+      "publishedAt": "2026-12-04T20:00:27Z",
+      "privacyStatus": "public",
+      "available": true
     }
   ]
 }

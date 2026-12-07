@@ -2,8 +2,56 @@
   "playlistId": "PLcfpQ4tk2k0XFXogv-as7Zu9SrGdiQLgt",
   "entries": [
     {
-      "videoId": "iK9gmxXyBR0",
+      "videoId": "Zo4hSRXD1Ww",
       "position": 0,
+      "title": "Closing the Agentic Loop — Kent C. Dodds",
+      "publishedAt": "2026-12-02T20:00:22Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "6zJIyE-Wy_8",
+      "position": 1,
+      "title": "\"I'm more productive, but I've never felt so tired.\" — Scott Tolinski, @syntaxfm",
+      "publishedAt": "2026-11-29T20:00:27Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "TvsF67C2F54",
+      "position": 2,
+      "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
+      "publishedAt": "2026-11-24T20:00:04Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "IPh9YsWvDQk",
+      "position": 3,
+      "title": "New Ways of Working with Codex — Dominik Kundel & Charlie Guo, OpenAI",
+      "publishedAt": "2026-11-17T19:43:56Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "O_zcc6Xl12g",
+      "position": 4,
+      "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
+      "publishedAt": "2026-11-14T18:30:09Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "vlfCjWuv4es",
+      "position": 5,
+      "title": "Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic",
+      "publishedAt": "2026-11-12T03:26:55Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "iK9gmxXyBR0",
+      "position": 6,
       "title": "Pick Problems That Survive When AI Solves Coding - Ara Khan, Cline",
       "publishedAt": "2026-11-11T00:00:32Z",
       "privacyStatus": "public",
@@ -11,7 +59,7 @@
     },
     {
       "videoId": "MQiojLnK-E0",
-      "position": 1,
+      "position": 7,
       "title": "60% of Our Data PRs Now Merge With No Human Review - Chetas Joshi, Robinhood",
       "publishedAt": "2026-11-10T01:00:08Z",
       "privacyStatus": "public",
@@ -19,7 +67,7 @@
     },
     {
       "videoId": "BTtyguoPvBU",
-      "position": 2,
+      "position": 8,
       "title": "How One Founder Manages 20 AI Coding Agents at Once - Ryan Carson, Untangle",
       "publishedAt": "2026-11-09T18:00:27Z",
       "privacyStatus": "public",
@@ -27,7 +75,7 @@
     },
     {
       "videoId": "Enn9dVrRXAo",
-      "position": 3,
+      "position": 9,
       "title": "Stop Doing Agent Archaeology on Your Team's Code - Richard Feldman, Delta",
       "publishedAt": "2026-11-09T08:00:16Z",
       "privacyStatus": "public",
@@ -35,7 +83,7 @@
     },
     {
       "videoId": "hX140a5klW0",
-      "position": 4,
+      "position": 10,
       "title": "AI Writes Code Faster Than Uber Can Merge It - Preetam Dwivedi & Manjari Akella, Uber",
       "publishedAt": "2026-11-09T07:00:15Z",
       "privacyStatus": "public",
@@ -43,7 +91,7 @@
     },
     {
       "videoId": "6TjFjHPjVH0",
-      "position": 5,
+      "position": 11,
       "title": "I Let Agents Refactor My Codebase for 3 Weeks. Then I Read the Code. — Keiji Kanazawa, Microsoft",
       "publishedAt": "2026-11-09T03:30:09Z",
       "privacyStatus": "public",
@@ -51,7 +99,7 @@
     },
     {
       "videoId": "21tuT-e4NVo",
-      "position": 6,
+      "position": 12,
       "title": "What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey",
       "publishedAt": "2026-11-08T20:00:21Z",
       "privacyStatus": "public",
@@ -59,15 +107,39 @@
     },
     {
       "videoId": "maitMe9HCvw",
-      "position": 7,
+      "position": 13,
       "title": "How to Get Frontier Coding Results at 70% Lower Cost - Nouha Dziri, Cohere",
       "publishedAt": "2026-11-07T08:00:33Z",
       "privacyStatus": "public",
       "available": true
     },
     {
+      "videoId": "1et3Lb_KLQo",
+      "position": 14,
+      "title": "I Don't Fear AI Slop. I Fear Untold Stories - Zack Proser, WorkOS",
+      "publishedAt": "2026-11-02T00:00:21Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "geMAe-PLJF4",
+      "position": 15,
+      "title": "I Made a Fruit Fly Review My Code - Nick Nisi, WorkOS",
+      "publishedAt": "2026-11-01T20:00:08Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "wP3P89YB9fA",
+      "position": 16,
+      "title": "Catch the Bugs Your Code Review Misses - Killian Carlsen-Phelan & Taylor Luttrell-Williams, Sonar",
+      "publishedAt": "2026-10-29T23:00:04Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
       "videoId": "Ok6QdZHCcI8",
-      "position": 8,
+      "position": 17,
       "title": "How Revolut Cut AI Coding Costs 90% With Self-Hosted Open Models - David Abitbol, Revolut",
       "publishedAt": "2026-10-29T09:00:21Z",
       "privacyStatus": "public",
@@ -75,7 +147,7 @@
     },
     {
       "videoId": "AnsXWH2_EBU",
-      "position": 9,
+      "position": 18,
       "title": "How Anthropic Merges 30,000 Code Changes a Day - Manish Kapur, Sonar & Addy Osmani, Anthropic",
       "publishedAt": "2026-10-28T23:00:26Z",
       "privacyStatus": "public",
@@ -83,7 +155,7 @@
     },
     {
       "videoId": "4UtrRVtUN_g",
-      "position": 10,
+      "position": 19,
       "title": "How to Build an AI Code Review Agent - Daksh Gupta, Greptile",
       "publishedAt": "2026-10-26T09:00:23Z",
       "privacyStatus": "public",
@@ -91,7 +163,7 @@
     },
     {
       "videoId": "kspZP5BgkEU",
-      "position": 11,
+      "position": 20,
       "title": "AI Writes the Code. So What's Left for Engineers? - Laurie Voss, Arize AI",
       "publishedAt": "2026-10-24T23:00:29Z",
       "privacyStatus": "public",
@@ -99,7 +171,7 @@
     },
     {
       "videoId": "bU5gDVyu_28",
-      "position": 12,
+      "position": 21,
       "title": "Does Code Quality Still Matter? It Depends on This — Max Kanat-Alexander, Capital One",
       "publishedAt": "2026-10-21T19:01:02Z",
       "privacyStatus": "public",
@@ -107,15 +179,39 @@
     },
     {
       "videoId": "adfw3xJBx1o",
-      "position": 13,
+      "position": 22,
       "title": "A Bank Built Its Own Coding Agent. It Took Off — Felippe Felisola Caso & Francesco Galletta, Monzo",
       "publishedAt": "2026-10-20T19:00:34Z",
       "privacyStatus": "public",
       "available": true
     },
     {
+      "videoId": "bI8WyG9YB0I",
+      "position": 23,
+      "title": "SonarQube + OpenAI: Agentic Development — Killian Carlsen-Phelan, Sonar",
+      "publishedAt": "2026-10-11T19:00:11Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "-AKPRSYccJc",
+      "position": 24,
+      "title": "How to Build Quality Gates into Agentic Coding Workflows — Nnenna Ndukwe, Qodo AI",
+      "publishedAt": "2026-10-11T16:00:29Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "ojJXgXLUQFc",
+      "position": 25,
+      "title": "The SDLC You Build Yourself — Andy Wong, Andrei Bocan & Shane Wolf, Atlassian",
+      "publishedAt": "2026-10-11T14:30:40Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
       "videoId": "I2LL_wd89-A",
-      "position": 14,
+      "position": 26,
       "title": "How VS Code Went from Monthly to Weekly Releases with AI — Harald Kirschner",
       "publishedAt": "2026-10-03T15:00:10Z",
       "privacyStatus": "public",
@@ -123,7 +219,7 @@
     },
     {
       "videoId": "HLTa7Vcs4X0",
-      "position": 15,
+      "position": 27,
       "title": "Why AI Didn't Actually Make You Ship Faster — Gabriel Spencer-Harper, Meticulous",
       "publishedAt": "2026-10-02T21:30:22Z",
       "privacyStatus": "public",
@@ -131,7 +227,7 @@
     },
     {
       "videoId": "LlgiOCmFG_w",
-      "position": 16,
+      "position": 28,
       "title": "Fixing the PR Bottleneck — Matt Pocock, AIHero",
       "publishedAt": "2026-09-26T00:07:54Z",
       "privacyStatus": "public",
@@ -139,7 +235,7 @@
     },
     {
       "videoId": "17-YSUHo6Lk",
-      "position": 17,
+      "position": 29,
       "title": "Building Blocks for Uber’s Software Factory— Uday Kiran Medisetty & Adam Huda, Uber",
       "publishedAt": "2026-08-21T13:00:06Z",
       "privacyStatus": "public",
@@ -147,7 +243,7 @@
     },
     {
       "videoId": "s-aixZYJG4c",
-      "position": 18,
+      "position": 30,
       "title": "The Last Human Code Review: Building Trust in AI-Generated Code — Itamar Friedman, Qodo",
       "publishedAt": "2026-08-20T13:30:38Z",
       "privacyStatus": "public",
@@ -155,7 +251,7 @@
     },
     {
       "videoId": "YgEv7IQzGdM",
-      "position": 19,
+      "position": 31,
       "title": "How to Kill the Code Review — Ankit Jain, Aviator",
       "publishedAt": "2026-08-17T20:00:08Z",
       "privacyStatus": "public",
@@ -163,7 +259,7 @@
     },
     {
       "videoId": "zkX03APVj0M",
-      "position": 20,
+      "position": 32,
       "title": "Emulated: The Data for Fully Autonomous Software Engineers and Companies — Joseph Wang",
       "publishedAt": "2026-07-31T21:00:03Z",
       "privacyStatus": "public",
@@ -171,7 +267,7 @@
     },
     {
       "videoId": "AMiyLItEtLA",
-      "position": 21,
+      "position": 33,
       "title": "fighting slop with slop — Vaibhav Gupta, Boundary",
       "publishedAt": "2026-07-31T01:11:30Z",
       "privacyStatus": "public",
@@ -179,7 +275,7 @@
     },
     {
       "videoId": "CgsWxRUY5Eo",
-      "position": 22,
+      "position": 34,
       "title": "AI Agents for Performance: Ship Faster, Pay Less — Rajat Shah, Netflix",
       "publishedAt": "2026-07-28T00:59:04Z",
       "privacyStatus": "public",
@@ -187,7 +283,7 @@
     },
     {
       "videoId": "Yk87oUPVaxU",
-      "position": 23,
+      "position": 35,
       "title": "DeepSWE: A Contamination-Resistant Coding Benchmark — James Shi, Datacurve",
       "publishedAt": "2026-07-26T18:10:56Z",
       "privacyStatus": "public",
@@ -195,7 +291,7 @@
     },
     {
       "videoId": "xIt_mTQp6mY",
-      "position": 24,
+      "position": 36,
       "title": "Loop Engineering from First Principles — Kyle Mistele, HumanLayer",
       "publishedAt": "2026-07-25T20:41:40Z",
       "privacyStatus": "public",
@@ -203,7 +299,7 @@
     },
     {
       "videoId": "9HbzAWnKbo4",
-      "position": 25,
+      "position": 37,
       "title": "From Signal to PR: Anatomy of a Self-Improving Agent — Jason Lopatecki, Arize",
       "publishedAt": "2026-07-24T20:15:32Z",
       "privacyStatus": "public",
@@ -211,7 +307,7 @@
     },
     {
       "videoId": "il1c1a2FufU",
-      "position": 26,
+      "position": 38,
       "title": "Full Workshop: Setting Yourself Up for Success —Jason Liu, OpenAI Codex",
       "publishedAt": "2026-07-24T15:00:06Z",
       "privacyStatus": "public",
@@ -219,7 +315,7 @@
     },
     {
       "videoId": "Ib5GBkD555M",
-      "position": 27,
+      "position": 39,
       "title": "Why Software Factories Fail",
       "publishedAt": "2026-07-23T16:30:06Z",
       "privacyStatus": "public",
@@ -227,7 +323,7 @@
     },
     {
       "videoId": "Cz4v1WHVyZc",
-      "position": 28,
+      "position": 40,
       "title": "HTML Is All Agents Need — James Russo, HeyGen",
       "publishedAt": "2026-07-21T18:54:01Z",
       "privacyStatus": "public",
@@ -235,7 +331,7 @@
     },
     {
       "videoId": "LqLoYksJ6do",
-      "position": 29,
+      "position": 41,
       "title": "We Gave an Agent Production Code Access and Then Tried to Sleep at Night — Moritz Johner, Form3",
       "publishedAt": "2026-07-20T17:17:53Z",
       "privacyStatus": "public",
@@ -243,7 +339,7 @@
     },
     {
       "videoId": "JJGbw4ggaFs",
-      "position": 30,
+      "position": 42,
       "title": "From Blind Spots to Merged PRs: Continuous Agentic Performance Optimization - May Walter, Hud",
       "publishedAt": "2026-07-19T13:45:06Z",
       "privacyStatus": "public",
@@ -251,7 +347,7 @@
     },
     {
       "videoId": "yv6xovSsB1U",
-      "position": 31,
+      "position": 43,
       "title": "Content Is Code - Matt Palmer, Conductor",
       "publishedAt": "2026-07-18T16:15:06Z",
       "privacyStatus": "public",
@@ -259,7 +355,7 @@
     },
     {
       "videoId": "zU4EagB311U",
-      "position": 32,
+      "position": 44,
       "title": "Agents Need Feature Flags - Sachin Gupta",
       "publishedAt": "2026-07-18T07:00:06Z",
       "privacyStatus": "public",
@@ -267,7 +363,7 @@
     },
     {
       "videoId": "RGSFUqzqErE",
-      "position": 33,
+      "position": 45,
       "title": "On AI and Knowledge — Pablo Castro, Distinguished Engineer & CVP for AI Knowledge, Microsoft",
       "publishedAt": "2026-07-17T16:30:06Z",
       "privacyStatus": "public",
@@ -275,7 +371,7 @@
     },
     {
       "videoId": "1P1hJ36rxM0",
-      "position": 34,
+      "position": 46,
       "title": "\"Software engineering is not about writing code\" — Benoit Schillings, Google DeepMind VP of Research",
       "publishedAt": "2026-07-17T15:24:44Z",
       "privacyStatus": "public",
@@ -283,7 +379,7 @@
     },
     {
       "videoId": "q4Tr-DknG2M",
-      "position": 35,
+      "position": 47,
       "title": "Recursive Model Improvement — Lee Robinson, Cursor, SpaceXAI",
       "publishedAt": "2026-07-15T20:13:51Z",
       "privacyStatus": "public",
@@ -291,7 +387,7 @@
     },
     {
       "videoId": "uU5Gv2h8-9g",
-      "position": 36,
+      "position": 48,
       "title": "Claude Fable, Claude Tag, and Anthropic's Culture — Cat Wu & Thariq Shihipar ft Simon Willison",
       "publishedAt": "2026-07-15T15:05:06Z",
       "privacyStatus": "public",
@@ -299,7 +395,7 @@
     },
     {
       "videoId": "8oyalrfwgjw",
-      "position": 37,
+      "position": 49,
       "title": "RLM: Recursive Language Models for Large Codebases - Shashi, Superagentic AI",
       "publishedAt": "2026-07-12T23:00:06Z",
       "privacyStatus": "public",
@@ -307,7 +403,7 @@
     },
     {
       "videoId": "7JgIS42mz7U",
-      "position": 38,
+      "position": 50,
       "title": "The AI bugpocalypse is here. Now what? - Jack Cable, Corridor",
       "publishedAt": "2026-07-12T22:00:09Z",
       "privacyStatus": "public",
@@ -315,7 +411,7 @@
     },
     {
       "videoId": "TJPInBjhE4Q",
-      "position": 39,
+      "position": 51,
       "title": "ReviewDebt: a practical framework for scoring every pull request — Sachin Gupta, Ebay",
       "publishedAt": "2026-07-12T12:15:38Z",
       "privacyStatus": "public",
@@ -323,7 +419,7 @@
     },
     {
       "videoId": "5192csoTkVo",
-      "position": 40,
+      "position": 52,
       "title": "remobi.app: Don't change your terminal workflow for mobile",
       "publishedAt": "2026-07-12T08:47:17Z",
       "privacyStatus": "public",
@@ -331,7 +427,7 @@
     },
     {
       "videoId": "WLXxTaPagA8",
-      "position": 41,
+      "position": 53,
       "title": "Every Solo Agent Builder Eventually Reinvents a Worse Version of CI/CD - Sumaiya Shrabony",
       "publishedAt": "2026-07-11T16:30:04Z",
       "privacyStatus": "public",
@@ -339,7 +435,7 @@
     },
     {
       "videoId": "9arM9b7JgOo",
-      "position": 42,
+      "position": 54,
       "title": "Develop at Idea Velocity - Jeffrey Lee-Chan, Snapchat",
       "publishedAt": "2026-07-11T14:45:18Z",
       "privacyStatus": "public",
@@ -347,7 +443,7 @@
     },
     {
       "videoId": "GdvKNwMcfd0",
-      "position": 43,
+      "position": 55,
       "title": "From Writing Code to Designing Systems: How the Developer Role is Changing — Chris Noring, Microsoft",
       "publishedAt": "2026-07-11T14:00:06Z",
       "privacyStatus": "public",
@@ -355,7 +451,7 @@
     },
     {
       "videoId": "xUnRQ9vLXxo",
-      "position": 44,
+      "position": 56,
       "title": "Everything we knew about software has changed — Theo Browne, @t3dotgg ​",
       "publishedAt": "2026-07-08T19:59:33Z",
       "privacyStatus": "public",
@@ -363,7 +459,7 @@
     },
     {
       "videoId": "HsxQICTLF84",
-      "position": 45,
+      "position": 57,
       "title": "Building an ACP-Compatible Agent Live — Bennet Fenner, Zed",
       "publishedAt": "2026-07-08T12:00:07Z",
       "privacyStatus": "public",
@@ -371,7 +467,7 @@
     },
     {
       "videoId": "HEFSExa0xl0",
-      "position": 46,
+      "position": 58,
       "title": "Teaching Coding Agents to do Spreadsheets - Nuno Campos, Witan Labs",
       "publishedAt": "2026-07-08T09:03:25Z",
       "privacyStatus": "public",
@@ -379,7 +475,7 @@
     },
     {
       "videoId": "CLttOU7n6sI",
-      "position": 47,
+      "position": 59,
       "title": "Respect The Process - Andrew Dumit, Watershed Technology Inc.",
       "publishedAt": "2026-07-07T23:31:49Z",
       "privacyStatus": "public",
@@ -387,7 +483,7 @@
     },
     {
       "videoId": "bRnoEpoK5m4",
-      "position": 48,
+      "position": 60,
       "title": "The Pipeline Is Dead - Iris ten Teije, Sky Valley Ambient Computing",
       "publishedAt": "2026-07-07T03:46:29Z",
       "privacyStatus": "public",
@@ -395,7 +491,7 @@
     },
     {
       "videoId": "Rx8f05JI_WA",
-      "position": 49,
+      "position": 61,
       "title": "SWE-Marathon: Evaluating Coding Agents at Billion-Token Scale - Rishi Desai, Abundant AI",
       "publishedAt": "2026-07-07T03:45:51Z",
       "privacyStatus": "public",
@@ -403,7 +499,7 @@
     },
     {
       "videoId": "9fubhllmsBU",
-      "position": 50,
+      "position": 62,
       "title": "Field Guide to Fable — Thariq Shihipar, Anthropic",
       "publishedAt": "2026-07-06T16:00:06Z",
       "privacyStatus": "public",
@@ -411,7 +507,7 @@
     },
     {
       "videoId": "kZsf_Sfm7RU",
-      "position": 51,
+      "position": 63,
       "title": "The Missing Layer After Launch - Raphael Kalandadze, Wandero AI",
       "publishedAt": "2026-07-05T03:15:05Z",
       "privacyStatus": "public",
@@ -419,7 +515,7 @@
     },
     {
       "videoId": "6bmM45jkMDY",
-      "position": 52,
+      "position": 64,
       "title": "You Can't Prompt the Room: The Last Skill AI Won't Replace - Balázs Horváth, VisualLabs",
       "publishedAt": "2026-06-29T02:30:20Z",
       "privacyStatus": "public",
@@ -427,7 +523,7 @@
     },
     {
       "videoId": "DqtmZE6Hl0g",
-      "position": 53,
+      "position": 65,
       "title": "The Prompt is the Platform - Dominik Tornow, Resonate HQ",
       "publishedAt": "2026-06-29T01:00:36Z",
       "privacyStatus": "public",
@@ -435,7 +531,7 @@
     },
     {
       "videoId": "dRmWYHuIJxM",
-      "position": 54,
+      "position": 66,
       "title": "We Cut 94% of AI Coding Tokens With a Local Code Index - Rajkumar Sakthivel, Tesco",
       "publishedAt": "2026-06-28T22:30:29Z",
       "privacyStatus": "public",
@@ -443,7 +539,7 @@
     },
     {
       "videoId": "OXMMN-XbxwA",
-      "position": 55,
+      "position": 67,
       "title": "Research to Reality: Bringing Frontier ML Research to Production - Vaidas Razgaitis, Higharc",
       "publishedAt": "2026-06-28T19:30:02Z",
       "privacyStatus": "public",
@@ -451,7 +547,7 @@
     },
     {
       "videoId": "whue9_YquGA",
-      "position": 56,
+      "position": 68,
       "title": "Building an Autonomous Engineering Org - Angie Jones, Agentic AI Foundation",
       "publishedAt": "2026-06-28T19:00:10Z",
       "privacyStatus": "public",
@@ -459,7 +555,7 @@
     },
     {
       "videoId": "IddXPepIAS4",
-      "position": 57,
+      "position": 69,
       "title": "Using Spec-Driven Development for Production Workflows - Erik Hanchett, AWS",
       "publishedAt": "2026-06-28T17:30:24Z",
       "privacyStatus": "public",
@@ -467,7 +563,7 @@
     },
     {
       "videoId": "jVjt-2g8NMY",
-      "position": 58,
+      "position": 70,
       "title": "A Genius With Amnesia - Victor Savkin, Nx",
       "publishedAt": "2026-06-26T01:15:06Z",
       "privacyStatus": "public",
@@ -475,7 +571,7 @@
     },
     {
       "videoId": "3hXJI2q0Jz8",
-      "position": 59,
+      "position": 71,
       "title": "Recursive Coding Agents - Raymond Weitekamp, OpenProse",
       "publishedAt": "2026-06-25T21:00:06Z",
       "privacyStatus": "public",
@@ -483,7 +579,7 @@
     },
     {
       "videoId": "ZD9-4fW2HhM",
-      "position": 60,
+      "position": 72,
       "title": "Build Systems, Not Code - Angie Jones, Agentic AI Foundation",
       "publishedAt": "2026-06-25T18:00:06Z",
       "privacyStatus": "public",
@@ -491,7 +587,7 @@
     },
     {
       "videoId": "zMiSRliEzv4",
-      "position": 61,
+      "position": 73,
       "title": "Self Driving Products: Product Signals to Pull Requests — Joshua Snyder, PostHog",
       "publishedAt": "2026-06-10T13:00:17Z",
       "privacyStatus": "public",
@@ -499,7 +595,7 @@
     },
     {
       "videoId": "EcqMYoIV57A",
-      "position": 62,
+      "position": 74,
       "title": "Why More Context Makes Your Agent Dumber and What to Do About It — Nupur Sharma, Qodo",
       "publishedAt": "2026-06-08T15:00:17Z",
       "privacyStatus": "public",
@@ -507,7 +603,7 @@
     },
     {
       "videoId": "wcUJWP6WpGM",
-      "position": 63,
+      "position": 75,
       "title": "SWE-rebench: Lessons from Evaluating Coding Agents — Ibragim Badertdinov, Nebius",
       "publishedAt": "2026-06-04T14:00:06Z",
       "privacyStatus": "public",
@@ -515,7 +611,7 @@
     },
     {
       "videoId": "504PvfXou5Y",
-      "position": 64,
+      "position": 76,
       "title": "BDD, ADR, PRD, WTF: Capturing Decisions for Humans and AI Alike — Michal Cichra, Safe Intelligence",
       "publishedAt": "2026-06-03T13:00:08Z",
       "privacyStatus": "public",
@@ -523,7 +619,7 @@
     },
     {
       "videoId": "KA5kPbdkK2E",
-      "position": 65,
+      "position": 77,
       "title": "How Lovable self-improves every hour — Benjamin Verbeek, Lovable",
       "publishedAt": "2026-06-02T16:00:33Z",
       "privacyStatus": "public",
@@ -531,7 +627,7 @@
     },
     {
       "videoId": "NuePCNMpWGc",
-      "position": 66,
+      "position": 78,
       "title": "Can LLMs generate Enterprise Quality Code? — Prasenjit Sarkar, Sonar",
       "publishedAt": "2026-05-31T18:00:21Z",
       "privacyStatus": "public",
@@ -539,7 +635,7 @@
     },
     {
       "videoId": "vy7o1g2iHY8",
-      "position": 67,
+      "position": 79,
       "title": "How I deleted 95% of my agent skills and got better results — Nick Nisi, WorkOS",
       "publishedAt": "2026-05-30T18:00:06Z",
       "privacyStatus": "public",
@@ -547,7 +643,7 @@
     },
     {
       "videoId": "phchDt63qAA",
-      "position": 68,
+      "position": 80,
       "title": "How We Built Zeta2: Training an Edit Prediction Model in Production — Ben Kunkle, Zed",
       "publishedAt": "2026-05-30T16:00:06Z",
       "privacyStatus": "public",
@@ -555,7 +651,7 @@
     },
     {
       "videoId": "V-L0INGTEOg",
-      "position": 69,
+      "position": 81,
       "title": "Reverse engineering a Viking VOIP phone protocol with Claude Code — Boris Starkov, Eleven Labs",
       "publishedAt": "2026-05-29T14:00:06Z",
       "privacyStatus": "public",
@@ -563,7 +659,7 @@
     },
     {
       "videoId": "li0SaBt9RDM",
-      "position": 70,
+      "position": 82,
       "title": "The AI Skill I Rely On Daily — Priscila Andre de Oliveira, Sentry",
       "publishedAt": "2026-05-27T17:00:06Z",
       "privacyStatus": "public",
@@ -571,7 +667,7 @@
     },
     {
       "videoId": "ugUeZ8-b-u0",
-      "position": 71,
+      "position": 83,
       "title": "Why Rust is the Ideal Language for Vibe-Coding — Daniel Szoke, Sentry",
       "publishedAt": "2026-05-27T15:00:06Z",
       "privacyStatus": "public",
@@ -579,7 +675,7 @@
     },
     {
       "videoId": "7gujZrJ9L5I",
-      "position": 72,
+      "position": 84,
       "title": "How Google DeepMind Runs Agents at Scale — KP Sawhney & Ian Ballantyne, Google DeepMind",
       "publishedAt": "2026-05-24T18:00:06Z",
       "privacyStatus": "public",
@@ -587,7 +683,7 @@
     },
     {
       "videoId": "W-SX_srBa3Y",
-      "position": 73,
+      "position": 85,
       "title": "Let's Talk About FOMAT: Fear of Missing Agent Time — Michael Richman, Cmd+Ctrl",
       "publishedAt": "2026-05-24T16:00:06Z",
       "privacyStatus": "public",
@@ -595,7 +691,7 @@
     },
     {
       "videoId": "5Sui_OnSRlY",
-      "position": 74,
+      "position": 86,
       "title": "The Missing Primitive for Agent Swarms — Lou Bichard, Ona",
       "publishedAt": "2026-05-23T16:00:06Z",
       "privacyStatus": "public",
@@ -603,7 +699,7 @@
     },
     {
       "videoId": "TeGsFFNqRLA",
-      "position": 75,
+      "position": 87,
       "title": "Fast Models Need Slow Developers — Sarah Chieng, Cerebras",
       "publishedAt": "2026-05-22T18:00:06Z",
       "privacyStatus": "public",
@@ -611,7 +707,7 @@
     },
     {
       "videoId": "dyHpnnlkTc8",
-      "position": 76,
+      "position": 88,
       "title": "Cooking with Agents in VS Code — Liam Hampton, Microsoft",
       "publishedAt": "2026-05-21T17:00:06Z",
       "privacyStatus": "public",
@@ -619,7 +715,7 @@
     },
     {
       "videoId": "VaS2h-dY1-4",
-      "position": 77,
+      "position": 89,
       "title": "Scaling Agents on Kubernetes with acpx and ACP — Onur Solmaz, OpenClaw",
       "publishedAt": "2026-05-21T15:00:06Z",
       "privacyStatus": "public",
@@ -627,7 +723,7 @@
     },
     {
       "videoId": "JomVvNDjGb8",
-      "position": 78,
+      "position": 90,
       "title": "Your Coding Agent Should Do AI System Engineering — Ben Burtenshaw, Hugging Face",
       "publishedAt": "2026-05-21T13:00:06Z",
       "privacyStatus": "public",
@@ -635,7 +731,7 @@
     },
     {
       "videoId": "yUmS-F9IX90",
-      "position": 79,
+      "position": 91,
       "title": "Don't Build Slop (4 Levels of AI Agent Maturity) - Ara Khan, Cline",
       "publishedAt": "2026-05-19T15:00:06Z",
       "privacyStatus": "public",
@@ -643,7 +739,7 @@
     },
     {
       "videoId": "L2r6vLlLgs8",
-      "position": 80,
+      "position": 92,
       "title": "Fighting AI with AI — Lawrence Jones, Incident",
       "publishedAt": "2026-05-17T16:30:07Z",
       "privacyStatus": "public",
@@ -651,7 +747,7 @@
     },
     {
       "videoId": "4_VQBbs2iQA",
-      "position": 81,
+      "position": 93,
       "title": "How Building with AI Can Double the Throughput of Your Engineering Team — Brian Scanlan, Intercom",
       "publishedAt": "2026-05-15T13:00:06Z",
       "privacyStatus": "public",
@@ -659,7 +755,7 @@
     },
     {
       "videoId": "VktrqzQgytY",
-      "position": 82,
+      "position": 94,
       "title": "CI/CD Is Dead, Agents Need Continuous Compute and Computers — Hugo Santos and Madison Faulkner",
       "publishedAt": "2026-05-13T13:00:06Z",
       "privacyStatus": "public",
@@ -667,7 +763,7 @@
     },
     {
       "videoId": "4VhbYlfC7Gs",
-      "position": 83,
+      "position": 95,
       "title": "Malleable Evals: Why Are We Evaluating Adaptive Systems with Static Tests? — Vincent Koc, OpenClaw",
       "publishedAt": "2026-05-12T16:00:06Z",
       "privacyStatus": "public",
@@ -675,7 +771,7 @@
     },
     {
       "videoId": "vAIDdLKB6-w",
-      "position": 84,
+      "position": 96,
       "title": "A Piece of Pi: Embedding The OpenClaw Coding Agent In Your Product — Matthias Luebken, Tavon",
       "publishedAt": "2026-05-11T17:00:06Z",
       "privacyStatus": "public",
@@ -683,7 +779,7 @@
     },
     {
       "videoId": "Wmp2Tku2PrI",
-      "position": 85,
+      "position": 97,
       "title": "Vibe Engineering Effect Apps — Michael Arnaldi, Effectful",
       "publishedAt": "2026-05-07T15:00:06Z",
       "privacyStatus": "public",
@@ -691,7 +787,7 @@
     },
     {
       "videoId": "ow1we5PzK-o",
-      "position": 86,
+      "position": 98,
       "title": "The Multi-Agent Architecture That Actually Ships — Luke Alvoeiro, Factory",
       "publishedAt": "2026-05-06T15:00:06Z",
       "privacyStatus": "public",
@@ -699,7 +795,7 @@
     },
     {
       "videoId": "2TLXsxkz0zI",
-      "position": 87,
+      "position": 99,
       "title": "Ralph Loops: Build Dumb AI Loops That Ship — Chris Parsons, Cherrypick",
       "publishedAt": "2026-05-04T14:00:17Z",
       "privacyStatus": "public",
@@ -707,7 +803,7 @@
     },
     {
       "videoId": "W76woOYHlvY",
-      "position": 88,
+      "position": 100,
       "title": "Software Engineering Is Becoming Plan and Review — Louis Knight-Webb, Vibe Kanban",
       "publishedAt": "2026-05-02T21:00:06Z",
       "privacyStatus": "public",
@@ -715,7 +811,7 @@
     },
     {
       "videoId": "juoNbJiZUi0",
-      "position": 89,
+      "position": 101,
       "title": "LLM codegen fails and how to stop 'em — Danilo Campos, PostHog",
       "publishedAt": "2026-04-30T14:00:06Z",
       "privacyStatus": "public",
@@ -723,7 +819,7 @@
     },
     {
       "videoId": "WE_Gnowy3uw",
-      "position": 90,
+      "position": 102,
       "title": "Replacing 12K LoC with a 200 LoC Skill — David Gomes, Cursor",
       "publishedAt": "2026-04-30T12:00:06Z",
       "privacyStatus": "public",
@@ -731,7 +827,7 @@
     },
     {
       "videoId": "MhHEGMFCEB0",
-      "position": 91,
+      "position": 103,
       "title": "OpenAI Codex Masterclass  — Vaibhav Srivastav & Katia Gil Guzman",
       "publishedAt": "2026-04-29T16:00:06Z",
       "privacyStatus": "public",
@@ -739,7 +835,7 @@
     },
     {
       "videoId": "rnDm57Py54A",
-      "position": 92,
+      "position": 104,
       "title": "Building your own software factory — Eric Zakariasson, Cursor",
       "publishedAt": "2026-04-28T18:00:06Z",
       "privacyStatus": "public",
@@ -747,7 +843,7 @@
     },
     {
       "videoId": "ClWD8OEYgp8",
-      "position": 93,
+      "position": 105,
       "title": "Collaborative AI Engineering: One Dev, Two Dozen Agents, Zero Alignment — Maggie Appleton, GitHub",
       "publishedAt": "2026-04-26T15:00:06Z",
       "privacyStatus": "public",
@@ -755,7 +851,7 @@
     },
     {
       "videoId": "kR64LOqBBCU",
-      "position": 94,
+      "position": 106,
       "title": "AgentCraft: Putting the Orc in Orchestration — Ido Salomon",
       "publishedAt": "2026-04-25T16:00:06Z",
       "privacyStatus": "public",
@@ -763,7 +859,7 @@
     },
     {
       "videoId": "-QFHIoCo-Ko",
-      "position": 95,
+      "position": 107,
       "title": "Full Walkthrough: Workflow for AI Coding — Matt Pocock",
       "publishedAt": "2026-04-24T15:15:38Z",
       "privacyStatus": "public",
@@ -771,7 +867,7 @@
     },
     {
       "videoId": "v4F1gFy-hqg",
-      "position": 96,
+      "position": 108,
       "title": "\"Software Fundamentals Matter More Than Ever\" — Matt Pocock",
       "publishedAt": "2026-04-23T15:15:06Z",
       "privacyStatus": "public",
@@ -779,7 +875,7 @@
     },
     {
       "videoId": "CS5Cmz5FssI",
-      "position": 97,
+      "position": 109,
       "title": "How AI is changing Software Engineering: A Conversation with Gergely Orosz, @pragmaticengineer",
       "publishedAt": "2026-04-21T16:00:06Z",
       "privacyStatus": "public",
@@ -787,7 +883,7 @@
     },
     {
       "videoId": "8txf05vVVl4",
-      "position": 98,
+      "position": 110,
       "title": "Code Mode: Let the Code do the Talking - Sunil Pai, Cloudflare",
       "publishedAt": "2026-04-19T17:19:35Z",
       "privacyStatus": "public",
@@ -795,7 +891,7 @@
     },
     {
       "videoId": "_Zcw_sVF6hU",
-      "position": 99,
+      "position": 111,
       "title": "The Friction is Your Judgment — Armin Ronacher & Cristina Poncela Cubeiro, Earendil",
       "publishedAt": "2026-04-18T10:30:06Z",
       "privacyStatus": "public",
@@ -803,7 +899,7 @@
     },
     {
       "videoId": "RjfbvDXpFls",
-      "position": 100,
+      "position": 112,
       "title": "Building pi in a World of Slop — Mario Zechner",
       "publishedAt": "2026-04-16T22:58:06Z",
       "privacyStatus": "public",
@@ -811,7 +907,7 @@
     },
     {
       "videoId": "BEKc4P87XKo",
-      "position": 101,
+      "position": 113,
       "title": "Agentic Engineering: Working With AI, Not Just Using It — Brendan O'Leary",
       "publishedAt": "2026-04-07T23:00:06Z",
       "privacyStatus": "public",
@@ -819,23 +915,199 @@
     },
     {
       "videoId": "eIoohUmYpGI",
-      "position": 102,
+      "position": 114,
       "title": "The Infinite Software Crisis – Jake Nations, Netflix",
       "publishedAt": "2025-12-20T17:00:06Z",
       "privacyStatus": "public",
       "available": true
     },
     {
+      "videoId": "n991Yxo1aOI",
+      "position": 115,
+      "title": "Vibe Coding with Confidence — Itamar Friedman, Qodo",
+      "publishedAt": "2025-08-06T15:59:51Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Dc3qOA9WOnE",
+      "position": 116,
+      "title": "Vibes won't cut it — Chris Kelly, Augment Code",
+      "publishedAt": "2025-08-03T04:32:17Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "eOxOzcw70f0",
+      "position": 117,
+      "title": "Real World Development with GitHub Copilot and VS Code — Harald Kirschner, Christopher Harrison",
+      "publishedAt": "2025-08-03T04:30:57Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Fzb1a24hF-o",
+      "position": 118,
+      "title": "Ship Agents that Ship: A Hands-On Workshop - Kyle Penfound, Jeremy Adams, Dagger",
+      "publishedAt": "2025-07-27T22:30:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
       "videoId": "DdaAABdAqZY",
-      "position": 103,
+      "position": 119,
       "title": "Piloting agents in GitHub Copilot - Christopher Harrison, Microsoft",
       "publishedAt": "2025-07-26T07:00:13Z",
       "privacyStatus": "public",
       "available": true
     },
     {
+      "videoId": "iheWKg2Tkrk",
+      "position": 120,
+      "title": "Ship Production Software in Minutes, Not Months — Eno Reyes, Factory",
+      "publishedAt": "2025-07-25T23:11:00Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "x_1EumTaXeE",
+      "position": 121,
+      "title": "Beyond the Prototype: Using AI to Write High-Quality Code - Josh Albrecht, Imbue",
+      "publishedAt": "2025-07-25T23:10:37Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "o_hhkJtlbSs",
+      "position": 122,
+      "title": "Software Development Agents: What Works and What Doesn't - Robert Brennan, OpenHands",
+      "publishedAt": "2025-07-25T23:10:11Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "MI83buT_23o",
+      "position": 123,
+      "title": "Devin 2.0 and the Future of SWE - Scott Wu, Cognition",
+      "publishedAt": "2025-07-25T23:07:05Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "X4BwOu0GWb8",
+      "position": 124,
+      "title": "Your Coding Agent Just Got Cloned And Your Brain Isn't Ready - Rustin Banks, Google Jules",
+      "publishedAt": "2025-07-25T23:06:43Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Zniw5c9_jx8",
+      "position": 125,
+      "title": "Mentoring the Machine — Eric Hou, Augment Code",
+      "publishedAt": "2025-07-24T15:01:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "tbDDYKRFjhk",
+      "position": 126,
+      "title": "Does AI Actually Boost Developer Productivity? (100k Devs Study) - Yegor Denisov-Blanch, Stanford",
+      "publishedAt": "2025-07-23T17:00:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "TswQeKftnaw",
+      "position": 127,
+      "title": "AI powered entomology: Lessons from millions of AI code reviews — Tomas Reimers, Graphite",
+      "publishedAt": "2025-07-22T19:50:08Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Lue8K2jqfKk",
+      "position": 128,
+      "title": "Claude Code & the evolution of agentic coding — Boris Cherny, Anthropic",
+      "publishedAt": "2025-07-04T16:00:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "F_RyElT_gJk",
+      "position": 129,
+      "title": "The emerging skillset of wielding coding agents — Beyang Liu, Sourcegraph / Amp",
+      "publishedAt": "2025-06-30T22:54:36Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "6NIr_cYPglk",
+      "position": 130,
+      "title": "To the moon! Navigating deep context in legacy code with Augment Agent — Forrest Brazeal, Matt Ball",
+      "publishedAt": "2025-06-27T10:46:59Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "EAfP8pDs7h4",
+      "position": 131,
+      "title": "[Full Workshop] Vibe Coding at Scale: Customizing AI Assistants for Enterprise Environments",
+      "publishedAt": "2025-06-27T10:19:00Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "tHJSZ1-ZqcA",
+      "position": 132,
+      "title": "The Agent Awakens: Collaborative Development with Copilot - Christopher Harrison, GitHub",
+      "publishedAt": "2025-06-27T10:11:01Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "G1hhmz6mXT0",
+      "position": 133,
+      "title": "Collaborating with Agents in your Software Dev Workflow - Jon Peck & Christopher Harrison, Microsoft",
+      "publishedAt": "2025-06-27T10:05:42Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "JVuNPL5QO8Q",
+      "position": 134,
+      "title": "Windsurf everywhere, doing everything, all at once - Kevin Hou, Windsurf",
+      "publishedAt": "2025-06-23T15:00:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Iw_3cRf3lnM",
+      "position": 135,
+      "title": "Self Coding Agents — Colin Flaherty, Augment Code",
+      "publishedAt": "2025-04-21T16:00:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "UXOLprPvr-0",
+      "position": 136,
+      "title": "Building AI Agents with Real ROI in the Enterprise SDLC: Bruno (Booking.com) & Beyang (Sourcegraph)",
+      "publishedAt": "2025-04-08T17:00:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "bVNNvWq6dKo",
+      "position": 137,
+      "title": "How Windsurf writes 90% of your code with an Agentic IDE - Kevin Hou, Windsurf",
+      "publishedAt": "2025-03-11T19:17:46Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
       "videoId": "1oySeF37SZc",
-      "position": 104,
+      "position": 138,
       "title": "GitHub Next Explorations: Rahul Pandita",
       "publishedAt": "2025-02-08T21:31:24Z",
       "privacyStatus": "public",
@@ -843,7 +1115,7 @@
     },
     {
       "videoId": "prttz9_1XDc",
-      "position": 105,
+      "position": 139,
       "title": "Enhancing Quality and Security in CI: Gunjan Patel",
       "publishedAt": "2024-11-27T19:56:40Z",
       "privacyStatus": "public",
@@ -851,7 +1123,7 @@
     },
     {
       "videoId": "Up6WVA07QdE",
-      "position": 106,
+      "position": 140,
       "title": "The AI emperor has no DAUs  why most devs still don't use code AI: Quinn Slack",
       "publishedAt": "2024-11-20T20:28:33Z",
       "privacyStatus": "public",
@@ -859,7 +1131,7 @@
     },
     {
       "videoId": "Ve-akpov78Q",
-      "position": 107,
+      "position": 141,
       "title": "Code Generation and Maintenance at Scale: Morgante Pell",
       "publishedAt": "2024-10-17T18:52:20Z",
       "privacyStatus": "public",
@@ -867,7 +1139,7 @@
     },
     {
       "videoId": "DuZXbinJ4Uc",
-      "position": 108,
+      "position": 142,
       "title": "How Codeium Breaks Through the Ceiling for Retrieval: Kevin Hou",
       "publishedAt": "2024-07-31T20:04:07Z",
       "privacyStatus": "public",
@@ -875,7 +1147,7 @@
     },
     {
       "videoId": "pAbRL0h_SNs",
-      "position": 109,
+      "position": 143,
       "title": "Private video",
       "privacyStatus": "private",
       "available": false,
