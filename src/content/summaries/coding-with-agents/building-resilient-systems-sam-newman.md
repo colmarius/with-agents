@@ -4,7 +4,7 @@ title: "Building resilient systems with Sam Newman"
 resourceId: 35
 date: "2026-10-07"
 collection: "pragmatic-engineer-selected-conversations"
-order: 7
+order: 8
 videoId: "a0sZV0qIbI0"
 ---
 

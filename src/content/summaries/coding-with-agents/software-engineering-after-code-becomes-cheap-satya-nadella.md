@@ -4,7 +4,7 @@ title: "Software engineering after code becomes cheap with Satya Nadella"
 resourceId: 35
 date: "2026-11-16"
 collection: "pragmatic-engineer-selected-conversations"
-order: 3
+order: 4
 videoId: "0NE89Nzfk20"
 ---
 

@@ -1,5 +1,120 @@
 [
   {
+    "id": 241,
+    "addedDate": "2026-12-07",
+    "primarySection": "reliability",
+    "title": "Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic",
+    "subtitle": "Lydia Hallie on which Claude Code habits current models no longer need, and where permissions, sandboxes, hooks, and CI take over",
+    "url": "https://www.youtube.com/watch?v=vlfCjWuv4es",
+    "description": "Anthropic's Lydia Hallie walks an early-2026 Claude Code session forward to unattended, parallel work and explains where each human check moved: a trimmed CLAUDE.md, auto mode configured in plain English, deny rules for irreversible actions, an operating-system sandbox and cloud sessions to limit what commands can reach, hooks that exit with code 2, CI, and review scaled by risk. Product claims, change counts, and auto mode study figures are first-party and given without methods; Claude Code projects was in beta.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-12",
+    "duration": "17m 31s",
+    "topics": ["tools-harnesses", "safety-permissions", "review-verification"]
+  },
+  {
+    "id": 240,
+    "addedDate": "2026-12-07",
+    "primarySection": "reliability",
+    "title": "How to Build Quality Gates into Agentic Coding Workflows — Nnenna Ndukwe, Qodo AI",
+    "subtitle": "A vendor workshop running one change through rules, planning, local checks, and pull request review gates",
+    "url": "https://www.youtube.com/watch?v=-AKPRSYccJc",
+    "description": "A vendor workshop in which Qodo's Nnenna Ndukwe runs one refund feature for a demo FastAPI payments API through four gates: agent-selected repository rules, a detailed plan and execution template written before code, deterministic local checks (Ruff, Pyright, Bandit, pytest, conventional commits), and Qodo pull request review with automated fixes. Useful for its templates and gate order. Review findings come from Qodo's product, a model chooses which rules apply at review time, and the evidence is one demo run plus an anecdote.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-10-11",
+    "duration": "57m 45s",
+    "topics": [
+      "review-verification",
+      "prompting-orchestration",
+      "context-memory"
+    ]
+  },
+  {
+    "id": 239,
+    "addedDate": "2026-12-07",
+    "primarySection": "teams-ecosystem",
+    "title": "\"I'm more productive, but I've never felt so tired.\" — Scott Tolinski, Syntax",
+    "subtitle": "Scott Tolinski on overwork, pressure to produce, and decision fatigue from AI coding, with results from a developer survey",
+    "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+    "description": "Syntax co-host Scott Tolinski pairs his own stress from heavy AI coding with a five-question survey of more than 4,000 developers: about half prompt past their intended stopping time, most feel pressure to produce more, and most say their coding skills are declining. He links running several agents to decision fatigue and recommends habits and systems over willpower. The survey is self-reported, uncontrolled, and still open, so its figures are a snapshot; recruitment is not described, and some figures lack totals.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-11-29",
+    "duration": "26m 53s",
+    "topics": [
+      "collaboration-teams",
+      "business-adoption",
+      "prompting-orchestration"
+    ]
+  },
+  {
+    "id": 238,
+    "addedDate": "2026-12-07",
+    "primarySection": "reliability",
+    "title": "Closing the Agentic Loop — Kent C. Dodds",
+    "subtitle": "An autopilot audit, primitives catalog, pull request template, and scripted ship loop for agent-merged changes",
+    "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+    "description": "Kent C. Dodds explains how agents build, review, and merge most changes to Kody, his solo 1.5-million-line codebase, and offers npx kcd-skills@latest autopilot to audit a repository against his checklist. He covers a primitives catalog, decision records, an AGENTS.md capped at 21 lines and enforced by a test, a pull request template with reversibility and cleanup fields, a scripted ship loop that merges by risk, and agent friction reports. A solo developer's self-reported results with a product pitch; no defect or incident data.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-12-02",
+    "duration": "1h 2m 59s",
+    "topics": [
+      "review-verification",
+      "architecture-maintainability",
+      "context-memory"
+    ]
+  },
+  {
+    "id": 237,
+    "addedDate": "2026-12-07",
+    "primarySection": "workflows",
+    "title": "Why the Ghostty Creator Stopped Using Ghostty | Mitchell Hashimoto",
+    "subtitle": "Mitchell Hashimoto on overnight research runs, planning-to-implementation handoffs, and Rex, Superlogical's new terminal",
+    "url": "https://www.youtube.com/watch?v=rF50NzSIpik",
+    "description": "In a Show Me Your Stack episode, Mitchell Hashimoto, creator of Ghostty and founder of Superlogical, describes overnight research runs, handoff prompts from expensive planning models to cheaper implementation models, pull-request-sized tasks, and why he still reviews all code and writes human-facing text himself. Most of the video tours his tools and demos Rex, his company's new terminal. Despite the title, he never says he stopped using Ghostty and says he runs it in dark mode. The demo and product plans are first-party.",
+    "type": "video",
+    "source": "Show Me Your Stack",
+    "date": "2026-12-02",
+    "duration": "22m 25s",
+    "topics": ["tools-harnesses", "prompting-orchestration"]
+  },
+  {
+    "id": 236,
+    "addedDate": "2026-12-07",
+    "primarySection": "agent-systems",
+    "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+    "subtitle": "Orchestrator agents, shared context folders, automations, and review at pull-request volume",
+    "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+    "description": "Factory's Ross Cefalu presents Work Streams, in which an orchestrator agent splits a goal across worker agents, often in cloud sandboxes, that share a folder of plans and notes and wake on schedules or events. Dex Horthy shows a work stream he has run for two weeks on a Factory feature. The Q&A covers grouped pull-request walkthroughs, turning repeated review comments into lint rules, and cloud sandboxes versus git worktrees. A first-party product workshop: Work Streams runs only in Factory, and no benchmark numbers are given.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-12-04",
+    "duration": "1h 1m 25s",
+    "topics": [
+      "prompting-orchestration",
+      "tools-harnesses",
+      "context-memory",
+      "review-verification"
+    ]
+  },
+  {
+    "id": 235,
+    "addedDate": "2026-12-07",
+    "primarySection": "agent-systems",
+    "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+    "subtitle": "George Fraser on warehouse-grounded data agents, an in-database context map, and why per-system MCP tools fall short",
+    "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+    "description": "George Fraser of Fivetran, which merged with dbt Labs, argues that agents now do much dashboard and SQL work and that data teams should supply their context. He recommends connecting agents to the existing warehouse and dbt models rather than per-system MCP tools, storing a Markdown map in a database schema named agents, and using built-in vector indexes, shown in a Formula 1 demo. Fivetran sells parts of this pattern; company examples are his descriptions, and no eval results are shown.",
+    "type": "video",
+    "source": "AI Engineer",
+    "date": "2026-12-05",
+    "duration": "27m 21s",
+    "topics": ["context-memory", "tools-harnesses", "collaboration-teams"]
+  },
+  {
     "id": 234,
     "addedDate": "2026-11-30",
     "primarySection": "reliability",
@@ -2062,12 +2177,12 @@
     "id": 35,
     "primarySection": "reliability",
     "title": "The Pragmatic Engineer — selected conversations",
-    "subtitle": "Twenty-five curated conversations on agent workflows, software factories, software correctness, developer platforms, engineering leadership, resilient systems, and software quality",
+    "subtitle": "Twenty-six curated conversations on agent workflows, in-house agent platforms, software factories, software correctness, developer platforms, engineering leadership, resilient systems, and software quality",
     "url": "https://www.youtube.com/playlist?list=PLzwJJv8h-iciW53inSOkQA4mkG8TuQAUh",
-    "description": "A manually reviewed selection of Pragmatic Engineer conversations with Katelyn Lesse, Harjot Gill, Satya Nadella, Sean Allen, Will Larson, Uday Kiran Medisetty, Sam Newman, Maggie Appleton, Matt Pocock, Tibo Sottiaux, Martin Fowler, Dex Horthy, Boris Cherny, Mario Zechner and Armin Ronacher, Laura Tacho, Hillel Wayne, Mitchell Hashimoto, Kent Beck, Peter Steinberger, Grady Booch, Steve Yegge, DHH, Dax Raad, Charity Majors, and Addy Osmani. Topics include software factories and risk-based review, software correctness and fault-injection test workloads, engineering management and careers, developer platforms, resilient distributed systems, design prototyping, reusable skills, agent workflows, context and harness design, TDD and verification, architecture, measurement, accountability, and open-source governance. Practitioner observations, product-team and vendor claims, and forecasts are not controlled findings.",
+    "description": "A manually reviewed selection of Pragmatic Engineer conversations with Rahul Sengottuvelu and Veeral Patel, Katelyn Lesse, Harjot Gill, Satya Nadella, Sean Allen, Will Larson, Uday Kiran Medisetty, Sam Newman, Maggie Appleton, Matt Pocock, Tibo Sottiaux, Martin Fowler, Dex Horthy, Boris Cherny, Mario Zechner and Armin Ronacher, Laura Tacho, Hillel Wayne, Mitchell Hashimoto, Kent Beck, Peter Steinberger, Grady Booch, Steve Yegge, DHH, Dax Raad, Charity Majors, and Addy Osmani. Topics include software factories and risk-based review, background coding agents, agent-to-agent code review and automated approval, AI-spend routing at Ramp, software correctness and fault-injection test workloads, engineering management and careers, developer platforms, resilient distributed systems, design prototyping, reusable skills, agent workflows, context and harness design, TDD and verification, architecture, measurement, accountability, and open-source governance. Practitioner observations, product-team and vendor claims, and forecasts are not controlled findings.",
     "type": "playlist",
     "source": "The Pragmatic Engineer",
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "topics": [
       "prompting-orchestration",
       "collaboration-teams",

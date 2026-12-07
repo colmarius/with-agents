@@ -4,7 +4,7 @@ title: "How Anthropic builds software in 2026 with Katelyn Lesse"
 resourceId: 35
 date: "2026-11-25"
 collection: "pragmatic-engineer-selected-conversations"
-order: 1
+order: 2
 videoId: "9oNvKMd7xJo"
 ---
 

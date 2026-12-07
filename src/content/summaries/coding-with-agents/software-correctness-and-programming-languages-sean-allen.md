@@ -4,7 +4,7 @@ title: "Software correctness and programming languages with Sean Allen"
 resourceId: 35
 date: "2026-11-10"
 collection: "pragmatic-engineer-selected-conversations"
-order: 4
+order: 5
 videoId: "OrXKvOjR-vI"
 ---
 

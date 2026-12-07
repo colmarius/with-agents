@@ -7,6 +7,41 @@ type CatalogCuration = Pick<
 
 export const codingCuration = {
   assessmentsByResourceId: {
+    241: {
+      tier: 'useful',
+      reason:
+        'Gives specific Claude Code setup changes with the reason for each, such as deny rules checked before the auto mode classifier, a sandbox for what allowed commands can reach, and hook exit code 2; it is a first-party product walkthrough whose study and change-count figures come without methods.',
+    },
+    240: {
+      tier: 'useful',
+      reason:
+        'Walks one change through explicit planning, deterministic local, and pull request review gates with reusable plan templates; a Qodo vendor workshop on a demo app, where a model chooses which rules apply at review time and the only outcome evidence is anecdotal.',
+    },
+    239: {
+      tier: 'useful',
+      reason:
+        'The only catalog source that puts survey numbers behind prompting past stopping time, pressure to produce, and decision fatigue from parallel agents; the survey is self-selected and uncontrolled, recruitment is undescribed, some figures lack totals, and the remedies are personal habits.',
+    },
+    238: {
+      tier: 'context',
+      reason:
+        "A conference-length version of Dodds's agent delivery loop with a runnable repository audit and an explained pull request template; most mechanisms repeat his longer demonstration, and the results are a solo developer's own report.",
+    },
+    237: {
+      tier: 'context',
+      reason:
+        "Briefly shows a practitioner's plan-then-handoff routine and his choice of model by type of work, but most of the video is a personal stack tour and a first-party Rex demo, and his Pragmatic Engineer interview covers his agent workflow in more depth.",
+    },
+    236: {
+      tier: 'context',
+      reason:
+        "Shows a vendor's orchestrator, shared-folder, and automation design for long-running multi-agent work, with transferable notes on review walkthroughs, lint rules drawn from review comments, and sandboxes versus worktrees; the product runs only in Factory and its results are first-party claims without benchmarks.",
+    },
+    235: {
+      tier: 'useful',
+      reason:
+        'Gives a concrete, reusable pattern for data agents: ground them in the existing warehouse and dbt models, keep a Markdown map of the database inside the database, and combine vector search with structured filters in one query; it is a vendor talk, and its company examples and quality claims are unmeasured.',
+    },
     234: {
       tier: 'useful',
       reason:
@@ -395,7 +430,7 @@ export const codingCuration = {
     35: {
       tier: 'essential',
       reason:
-        'Connects measurement, property-based testing and fault-injection workloads, bounded agent loops, risk-based review and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
+        'Connects measurement, property-based testing and fault-injection workloads, bounded agent loops, risk-based and agent-run review with automated approval and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
     },
     74: {
       tier: 'essential',

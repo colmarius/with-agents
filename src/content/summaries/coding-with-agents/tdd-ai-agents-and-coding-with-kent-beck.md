@@ -4,7 +4,7 @@ title: "TDD, AI agents and coding with Kent Beck"
 resourceId: 35
 date: "2025-06-11"
 collection: "pragmatic-engineer-selected-conversations"
-order: 18
+order: 19
 videoId: "aSXaxOdVtAQ"
 ---
 

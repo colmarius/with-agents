@@ -4,7 +4,7 @@ title: "Mitchell Hashimoto’s new way of writing code"
 resourceId: 35
 date: "2026-02-25"
 collection: "pragmatic-engineer-selected-conversations"
-order: 17
+order: 18
 videoId: "WjckELpzLOU"
 ---
 
