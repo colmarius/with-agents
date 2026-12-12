@@ -4,7 +4,7 @@ title: "Design Engineering with Maggie Appleton"
 resourceId: 35
 date: "2026-09-23"
 collection: "pragmatic-engineer-selected-conversations"
-order: 8
+order: 9
 videoId: "KZSzF0KEFRg"
 ---
 

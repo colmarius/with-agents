@@ -200,6 +200,38 @@
       "publishedAt": "2026-10-24T19:00:09Z",
       "privacyStatus": "public",
       "available": true
+    },
+    {
+      "videoId": "4VmugsE-iP0",
+      "position": 25,
+      "title": "How We Took an AI Agent From 41% to 97% Accurate - Milind Sunil Shah, Brainbase Labs",
+      "publishedAt": "2026-11-05T09:00:12Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "JGtkTjn4120",
+      "position": 26,
+      "title": "Why AI Makes You 100x Faster but Not Your Company - Mitchell Troyanovsky, Basis",
+      "publishedAt": "2026-11-04T00:00:29Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "BOCjybvJYM4",
+      "position": 27,
+      "title": "Continuously Improving Agents with Langfuse — Annabell Schäfer & Lotte Verheyden, ClickHouse",
+      "publishedAt": "2026-10-11T18:00:10Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "VZzUhELgYk4",
+      "position": 28,
+      "title": "The Devops Engineer Who Never Sleeps — Diamond Bishop, Datadog",
+      "publishedAt": "2025-04-22T16:00:06Z",
+      "privacyStatus": "public",
+      "available": true
     }
   ]
 }

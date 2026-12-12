@@ -4,7 +4,7 @@ title: "Software factories and code reviews with Harjot Gill"
 resourceId: 35
 date: "2026-11-18"
 collection: "pragmatic-engineer-selected-conversations"
-order: 2
+order: 3
 videoId: "4Cjb7691GJ8"
 ---
 
