@@ -90,16 +90,8 @@
       "available": true
     },
     {
-      "videoId": "7mBQknCnovM",
-      "position": 11,
-      "title": "312 - Understanding Pi Durable with Mario & Armin of Earendil",
-      "publishedAt": "2026-10-20T04:41:13Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "BLRReTwV8Fc",
-      "position": 12,
+      "position": 11,
       "title": "You need to check out Pi Durable",
       "publishedAt": "2026-10-16T11:30:18Z",
       "privacyStatus": "public",
@@ -107,7 +99,7 @@
     },
     {
       "videoId": "Z8lf5oWKfj0",
-      "position": 13,
+      "position": 12,
       "title": "Matt Pocock: The Most Valuable Skill to Learn in the Age of AI",
       "publishedAt": "2026-10-16T19:52:20Z",
       "privacyStatus": "public",
@@ -115,7 +107,7 @@
     },
     {
       "videoId": "bU5gDVyu_28",
-      "position": 14,
+      "position": 13,
       "title": "Does Code Quality Still Matter? It Depends on This — Max Kanat-Alexander, Capital One",
       "publishedAt": "2026-10-21T19:01:02Z",
       "privacyStatus": "public",
@@ -123,7 +115,7 @@
     },
     {
       "videoId": "MRQTlwcW-aQ",
-      "position": 15,
+      "position": 14,
       "title": "How Anthropic ships the #1 LLM in the World — with Katelyn Lesse and Angela Jiang",
       "publishedAt": "2026-10-27T18:37:32Z",
       "privacyStatus": "public",
@@ -131,7 +123,7 @@
     },
     {
       "videoId": "4UtrRVtUN_g",
-      "position": 16,
+      "position": 15,
       "title": "How to Build an AI Code Review Agent - Daksh Gupta, Greptile",
       "publishedAt": "2026-10-26T09:00:23Z",
       "privacyStatus": "public",
@@ -139,7 +131,7 @@
     },
     {
       "videoId": "xZX3pmaB8Hk",
-      "position": 17,
+      "position": 16,
       "title": "Exploits Now Beat Patches: Open Source Security in the AI Era - Patrick Smyth, Chainguard",
       "publishedAt": "2026-10-28T07:00:33Z",
       "privacyStatus": "public",
@@ -147,7 +139,7 @@
     },
     {
       "videoId": "dJBOrDIm6T0",
-      "position": 18,
+      "position": 17,
       "title": "Netlify CTO on future of agentic coding | Dana Lawson",
       "publishedAt": "2026-10-22T19:22:06Z",
       "privacyStatus": "public",
@@ -155,7 +147,7 @@
     },
     {
       "videoId": "czKuoutcwYc",
-      "position": 19,
+      "position": 18,
       "title": "Google’s approach to security review with agents",
       "publishedAt": "2026-10-20T20:34:09Z",
       "privacyStatus": "public",
@@ -163,23 +155,15 @@
     },
     {
       "videoId": "F8rc-ULd4_4",
-      "position": 20,
+      "position": 19,
       "title": "My Agentic Engineering Workflow (after 15,700 sessions)",
       "publishedAt": "2026-10-30T19:52:56Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "LAofDfe5s_Q",
-      "position": 21,
-      "title": "Raising an Agent - Features Are Meaningless Now (Season 2, Episode 8)",
-      "publishedAt": "2026-11-18T13:38:21Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "JNexz3Tbiu8",
-      "position": 22,
+      "position": 20,
       "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
       "publishedAt": "2026-11-22T20:00:27Z",
       "privacyStatus": "public",
@@ -187,7 +171,7 @@
     },
     {
       "videoId": "SRhXgeNluIk",
-      "position": 23,
+      "position": 21,
       "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
       "publishedAt": "2026-11-24T14:00:11Z",
       "privacyStatus": "public",
@@ -195,7 +179,7 @@
     },
     {
       "videoId": "9oNvKMd7xJo",
-      "position": 24,
+      "position": 22,
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
       "publishedAt": "2026-11-25T17:26:20Z",
       "privacyStatus": "public",
@@ -203,7 +187,7 @@
     },
     {
       "videoId": "LtHFZ1ziS8U",
-      "position": 25,
+      "position": 23,
       "title": "ZiP 7: la programmazione è risolta, la safety... no",
       "publishedAt": "2026-11-26T08:56:29Z",
       "privacyStatus": "public",
@@ -211,7 +195,7 @@
     },
     {
       "videoId": "TWP1c_m1Wpg",
-      "position": 26,
+      "position": 24,
       "title": "Your Design Looks AI Generated. Here's How Kevin Cannon (Superhuman) Can Tell.",
       "publishedAt": "2026-11-23T01:38:44Z",
       "privacyStatus": "public",
@@ -219,7 +203,7 @@
     },
     {
       "videoId": "f1jI38-E0rQ",
-      "position": 27,
+      "position": 25,
       "title": "The ‘Everywhere All At Once’ Cybersecurity Crisis | The Ezra Klein Show",
       "publishedAt": "2026-11-24T16:00:37Z",
       "privacyStatus": "public",
@@ -227,23 +211,15 @@
     },
     {
       "videoId": "-NFMsM2y0Vk",
-      "position": 28,
+      "position": 26,
       "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory",
       "publishedAt": "2026-11-23T20:00:40Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "w0oOxs0WKNk",
-      "position": 29,
-      "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
-      "publishedAt": "2026-11-22T13:00:05Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "L8HdlknRkA4",
-      "position": 30,
+      "position": 27,
       "title": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
       "publishedAt": "2026-11-24T18:00:35Z",
       "privacyStatus": "public",
@@ -251,7 +227,7 @@
     },
     {
       "videoId": "O_zcc6Xl12g",
-      "position": 31,
+      "position": 28,
       "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
       "publishedAt": "2026-11-14T18:30:09Z",
       "privacyStatus": "public",
@@ -259,23 +235,15 @@
     },
     {
       "videoId": "TbKkN1cesTo",
-      "position": 32,
+      "position": 29,
       "title": "An honest conversation about what's happening in AI",
       "publishedAt": "2026-11-27T18:33:23Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "0NE89Nzfk20",
-      "position": 33,
-      "title": "Software engineering after code becomes cheap with Satya Nadella",
-      "publishedAt": "2026-11-16T13:26:00Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "lCtMq8jegvo",
-      "position": 34,
+      "position": 30,
       "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
       "publishedAt": "2026-11-28T03:18:18Z",
       "privacyStatus": "public",
@@ -283,7 +251,7 @@
     },
     {
       "videoId": "4Cjb7691GJ8",
-      "position": 35,
+      "position": 31,
       "title": "Software factories and code reviews with Harjot Gill",
       "publishedAt": "2026-11-18T18:03:02Z",
       "privacyStatus": "public",
@@ -291,7 +259,7 @@
     },
     {
       "videoId": "TvsF67C2F54",
-      "position": 36,
+      "position": 32,
       "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
       "publishedAt": "2026-11-24T20:00:04Z",
       "privacyStatus": "public",
@@ -299,7 +267,7 @@
     },
     {
       "videoId": "wFj0jbgSJmU",
-      "position": 37,
+      "position": 33,
       "title": "How Ramp builds with AI",
       "publishedAt": "2026-12-02T16:54:43Z",
       "privacyStatus": "public",
@@ -307,7 +275,7 @@
     },
     {
       "videoId": "jluFLznjXSo",
-      "position": 38,
+      "position": 34,
       "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
       "publishedAt": "2026-12-05T00:00:29Z",
       "privacyStatus": "public",
@@ -315,9 +283,73 @@
     },
     {
       "videoId": "OU0iA4Xo3Xw",
-      "position": 39,
+      "position": 35,
       "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
       "publishedAt": "2026-12-04T20:00:27Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "PKujuU-hPto",
+      "position": 36,
+      "title": "Raising an Agent - How to Spin Out Your Company (Season 2, Episode 9)",
+      "publishedAt": "2026-12-09T11:30:28Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "f2myfCwnxg4",
+      "position": 37,
+      "title": "State of Agentic Coding #13 with David, Armin, and Ben",
+      "publishedAt": "2026-12-10T14:13:22Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "7mBQknCnovM",
+      "position": 38,
+      "title": "312 - Understanding Pi Durable with Mario & Armin of Earendil",
+      "publishedAt": "2026-10-20T04:41:13Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "w0oOxs0WKNk",
+      "position": 39,
+      "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
+      "publishedAt": "2026-11-22T13:00:05Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "s0Pu4pS1v-I",
+      "position": 40,
+      "title": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
+      "publishedAt": "2026-12-10T13:48:31Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "kdAD7Wh9L-M",
+      "position": 41,
+      "title": "When your first love is an AI | Yuval Noah Harari",
+      "publishedAt": "2026-12-12T03:38:58Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "0NE89Nzfk20",
+      "position": 42,
+      "title": "Software engineering after code becomes cheap with Satya Nadella",
+      "publishedAt": "2026-11-16T13:26:00Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "otF2zoef_b4",
+      "position": 43,
+      "title": "How to review AI-generated code (6-Step Guide)",
+      "publishedAt": "2026-12-12T20:00:27Z",
       "privacyStatus": "public",
       "available": true
     }
