@@ -4,7 +4,7 @@ title: "Will AI Agents Change Programming Languages?"
 resourceId: 31
 date: "2026-11-05"
 collection: "the-west-coast-builders"
-order: 1
+order: 2
 videoId: "D_or7cP7-Nw"
 ---
 
