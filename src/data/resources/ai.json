@@ -1,5 +1,33 @@
 [
   {
+    "id": 244,
+    "addedDate": "2026-12-14",
+    "primarySection": "concepts-capabilities",
+    "title": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
+    "subtitle": "Capability trends, AI-accelerated research, safety, and efficiency in a university panel",
+    "url": "https://www.youtube.com/watch?v=s0Pu4pS1v-I",
+    "description": "Anthropic co-founder and chief science officer Jared Kaplan presents METR's task-length trend, an internal estimate that AI roughly doubles Anthropic's research speed, and AI-assisted results in mathematics and biology, then discusses safety, alignment training, and energy limits with ETH Zurich systems professor Ana Klimovic. Klimovic adds an efficiency perspective: useful intelligence per unit of energy, agent-driven token demand, and verifying cheaply generated code. Anthropic figures are first-party claims, and Kaplan's timelines for robotics, science, and organizational automation are forecasts.",
+    "type": "video",
+    "source": "ETH Zürich",
+    "date": "2026-12-10",
+    "duration": "1h 1m 55s",
+    "topics": ["models-evaluation", "safety-permissions", "society-governance"]
+  },
+  {
+    "id": 243,
+    "addedDate": "2026-12-14",
+    "primarySection": "implications-risks",
+    "title": "When your first love is an AI | Yuval Noah Harari",
+    "subtitle": "Testing AI consciousness, AI companions as a relationship template, and legal personhood",
+    "url": "https://www.youtube.com/watch?v=kdAD7Wh9L-M",
+    "description": "Yuval Noah Harari and consciousness researcher Liad Mudrik discuss whether AI could be conscious, how scientists might test for it, and why Harari thinks AI systems and their makers have incentives to fake it. Harari then argues that AI companions could become children's template for relationships and encourage narcissism, and repeats his warnings about unintelligible AI finance and AI legal personhood. These are Harari's arguments and forecasts; Mudrik describes proposed research approaches, not results.",
+    "type": "video",
+    "source": "Yuval Noah Harari",
+    "date": "2026-12-12",
+    "duration": "43m 11s",
+    "topics": ["society-governance", "information-trust", "models-evaluation"]
+  },
+  {
     "id": 231,
     "addedDate": "2026-11-30",
     "primarySection": "implications-risks",

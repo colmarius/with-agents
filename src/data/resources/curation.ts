@@ -7,10 +7,15 @@ type CatalogCuration = Pick<
 
 export const codingCuration = {
   assessmentsByResourceId: {
-    242: {
+    245: {
       tier: 'useful',
       reason:
         'Explains why separate browser profiles can still write to the same service account and gives agents a concrete way to divide work and check results.',
+    },
+    242: {
+      tier: 'context',
+      reason:
+        'A short list of review aids for pull requests that cannot be split, including a generated test map and an audio summary; it is a Google product demo on one pull request with no evidence of what each step catches, and other catalog resources cover walkthrough and visual-QA review in more depth.',
     },
     241: {
       tier: 'useful',
@@ -545,7 +550,7 @@ export const codingCuration = {
     31: {
       tier: 'useful',
       reason:
-        "Collects practitioner interviews on harness design, supplying useful context, automating bug triage, and when automation can replace review; claims and forecasts remain the guests' accounts.",
+        "Collects practitioner interviews on harness design, supplying useful context, isolating parallel agents, automating bug triage, and when automation can replace review; claims and forecasts remain the guests' accounts.",
     },
     32: {
       tier: 'useful',
@@ -1107,6 +1112,16 @@ export const securityCuration = {
 
 export const aiCuration = {
   assessmentsByResourceId: {
+    244: {
+      tier: 'useful',
+      reason:
+        "A compact first-party account from Anthropic's research lead of capability trends, AI-accelerated research, and alignment training, with an academic systems counterpoint on efficiency; Anthropic figures are unverified and the general-audience Q&A stays brief.",
+    },
+    243: {
+      tier: 'useful',
+      reason:
+        'The only Harari conversation here that engages a consciousness scientist on how AI consciousness might be tested and why incentives to fake it complicate testing; its relationship, finance, and personhood arguments largely repeat his other interviews.',
+    },
     231: {
       tier: 'context',
       reason:

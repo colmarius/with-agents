@@ -1,6 +1,6 @@
 [
   {
-    "id": 242,
+    "id": 245,
     "addedDate": "2026-12-03",
     "primarySection": "agent-systems",
     "title": "Parallel Browser Automation with Isolated Browser Forks",
@@ -15,6 +15,20 @@
       "context-memory",
       "safety-permissions"
     ]
+  },
+  {
+    "id": 242,
+    "addedDate": "2026-12-14",
+    "primarySection": "reliability",
+    "title": "How to review AI-generated code (6-Step Guide)",
+    "subtitle": "YK Sugi on slicing very large pull requests into summaries, test maps, visual walkthroughs, visual QA, and audio reviews",
+    "url": "https://www.youtube.com/watch?v=otF2zoef_b4",
+    "description": "YK Sugi argues that pull requests too large to read line by line should first be split if possible, then reviewed from several angles: automated review comments, per-file summaries and follow-up questions in a coding agent, a generated TESTING.md, an interactive architecture walkthrough, automated visual QA critics, and an audio summary. He closes by matching end-to-end tests to UI, CLI, and data-heavy applications. This is Google vendor content demonstrated on a single pull request in a demo repository with Gemini, Antigravity, and Gemini 4 Hydrogen; it gives no evidence of how much each step catches.",
+    "type": "video",
+    "source": "Google Cloud Tech",
+    "date": "2026-12-12",
+    "duration": "9m 15s",
+    "topics": ["review-verification", "tools-harnesses"]
   },
   {
     "id": 241,
@@ -2266,12 +2280,12 @@
     "id": 31,
     "primarySection": "agent-systems",
     "title": "The West Coast Builders — coding-agent collection",
-    "subtitle": "Ten selected interviews on harnesses, multi-agent workflows, context, and review",
+    "subtitle": "Eleven selected interviews on harnesses, multi-agent workflows, isolated execution, context, and review",
     "url": "https://www.youtube.com/playlist?list=PLV_xLvHFOwiuvtEhsFIW55AdFFP7Rpnvg",
-    "description": "Ten selected conversations with Lucas Meijer, Dana Lawson, Jinjing Liang, Gil Feig, Ben Vinegar, Thorsten Ball, Li Yin, Quinn Slack, Mario Zechner, and Peter Steinberger from Mayank Gupta's broader interview playlist. Topics include agent harnesses, workflow redesign, parallel worktrees, inspectable session history, review and rollback, automated bug reproduction and bisection, architecture, model economics, and durable context. Product claims and forecasts remain the guests' accounts, not independently verified results.",
+    "description": "Eleven selected conversations with Michiel Voortman, Lucas Meijer, Dana Lawson, Jinjing Liang, Gil Feig, Ben Vinegar, Thorsten Ball, Li Yin, Quinn Slack, Mario Zechner, and Peter Steinberger from Mayank Gupta's broader interview playlist. Topics include agent harnesses, workflow redesign, parallel worktrees, per-task virtual machines started from snapshots that keep processes running, inspectable session history, review and rollback, automated bug reproduction and bisection, architecture, model economics, and durable context. Product claims and forecasts remain the guests' accounts, not independently verified results.",
     "type": "playlist",
     "source": "Mayank Gupta",
-    "date": "2026-11-05",
+    "date": "2026-12-11",
     "topics": [
       "tools-harnesses",
       "prompting-orchestration",
@@ -2385,7 +2399,7 @@
     "primarySection": "teams-ecosystem",
     "title": "State of Agentic Coding - Series",
     "url": "https://www.youtube.com/playlist?list=PLg3sejGUAdUZMKADp-KCcC6m5qKjD88bT",
-    "description": "Armin Ronacher and Ben Vinegar track agentic coding through monthly conversations about models, harnesses, software quality, open source, infrastructure, economics, and the changing role of developers. Episode 12 compares bounded agent factories, task-specific model choices, optimization constraints, restricted production access, and local versus remote development, with practitioner accounts rather than controlled comparisons.",
+    "description": "Armin Ronacher and Ben Vinegar track agentic coding through monthly conversations about models, harnesses, software quality, open source, infrastructure, economics, and the changing role of developers. Episode 13, with Sentry co-founder David Cramer, questions subsidized token spend and the value of agent side projects, and describes Sentry's Junior agent, with practitioner accounts and first-party claims rather than measurements.",
     "type": "playlist",
     "source": "Armin Ronacher",
     "date": "2025-12-15",
@@ -2401,7 +2415,7 @@
     "primarySection": "agent-systems",
     "title": "Raising an Agent Season 2 - Series",
     "url": "https://ampcode.com/podcast",
-    "description": "The second season of Amp's documentary podcast follows the team's move from locally managed coding agents to remote-controllable, parallel agents running in isolated environments. The first seven episodes cover Amp Neo, ephemeral orbs, verification, production feedback loops, 'jellyware,' software economics, workflow evaluations, operational reliability, and the changing role of personal computers. Later episodes examine broader agent responsibilities, token budgets, specialized runners, team coordination, and feature-flagged releases. Episode 7 connects architectural iteration and direct customer contact with quality culture, behavior-based verification, and the failure costs of shipping without mandatory code review. Episode 8 argues that feature lists lose value once agents make features cheap, and covers Spaces, Boxes for small agent-maintained internal apps, agent-assisted API migrations, and a permissions conflict that agents did not prevent.",
+    "description": "The second season of Amp's documentary podcast follows the team's move from locally managed coding agents to remote-controllable, parallel agents running in isolated environments. The first seven episodes cover Amp Neo, ephemeral orbs, verification, production feedback loops, 'jellyware,' software economics, workflow evaluations, operational reliability, and the changing role of personal computers. Later episodes examine broader agent responsibilities, token budgets, specialized runners, team coordination, and feature-flagged releases. Episode 7 connects architectural iteration and direct customer contact with quality culture, behavior-based verification, and the failure costs of shipping without mandatory code review. Episode 8 argues that feature lists lose value once agents make features cheap, and covers Spaces, Boxes for small agent-maintained internal apps, agent-assisted API migrations, and a permissions conflict that agents did not prevent. Episode 9 explains how Amp spun out of Sourcegraph, covering the board conversation, a mirrored cap table, large equity stakes for an opt-in team, and why the hosts think a CEO must remove process such as mandatory pull requests rather than merely discourage it.",
     "type": "playlist",
     "source": "Amp, Inc.",
     "date": "2026-07-17",

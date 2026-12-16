@@ -204,8 +204,16 @@
     {
       "videoId": "mpzAD2AOGj4",
       "position": 25,
-      "title": "Stop Prompting AI Agents, Engineer Them Instead | Zach Lloyd (Warp CEO)",
+      "title": "Engineer your AI agents",
       "publishedAt": "2026-11-30T17:18:32Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "4Okygf9fNJM",
+      "position": 26,
+      "title": "He raised money to kill Localhost",
+      "publishedAt": "2026-12-11T15:48:59Z",
       "privacyStatus": "public",
       "available": true
     }

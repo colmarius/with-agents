@@ -3,7 +3,7 @@ addedDate: '2026-08-07'
 title: "OpenClaw Creator built App to Control Claude Code"
 resourceId: 31
 collection: "the-west-coast-builders"
-order: 10
+order: 11
 videoId: "fu7th5HiADo"
 date: "2025-07-02"
 ---
