@@ -7,6 +7,21 @@ type CatalogCuration = Pick<
 
 export const codingCuration = {
   assessmentsByResourceId: {
+    247: {
+      tier: 'context',
+      reason:
+        'States a clear case that CLIs, editable config files, and detailed error messages make an environment agent-friendly, and gives DHH’s own token costs and his explanation of 16-hour days; much of it is Omarchy promotion and forecasts, and resource 204 covers Omarchy and his agent workflow in more depth.',
+    },
+    246: {
+      tier: 'context',
+      reason:
+        'Adds the "please do investigate" framing for goal-level prompting, one concrete speedup prompt, and DHH’s account of 16-hour agent days, but these are short anecdotes inside a long conversation that is mostly history and opinion, and resource 233 covers ambitious prompting more directly.',
+    },
+    245: {
+      tier: 'useful',
+      reason:
+        'Gives a practitioner’s explicit rule for which agent code can go unread, the errors his reviews of a low-level library still catch, and an orchestrator setup that keeps every commit reviewable; the workflow and results are his own unmeasured account, and the second half is a terminal-internals explainer tied to his product.',
+    },
     242: {
       tier: 'context',
       reason:
@@ -1107,6 +1122,21 @@ export const securityCuration = {
 
 export const aiCuration = {
   assessmentsByResourceId: {
+    250: {
+      tier: 'useful',
+      reason:
+        'A leading mathematician’s firsthand account of where AI helps and fails in research, separating AI’s breadth from human depth and placing the bottleneck in understanding results, with candid limits on undisclosed cost and success rates; it is an edited monologue that rests on one benchmark and his own experience.',
+    },
+    249: {
+      tier: 'useful',
+      reason:
+        'A clear first-party explanation from DeepMind’s chair of why AI advances fastest in verifiable domains, where experimental science still needs labs, and what he thinks AGI still lacks; DeepMind and Isomorphic claims are unverified, and the safety discussion stays general.',
+    },
+    248: {
+      tier: 'context',
+      reason:
+        'Updates Gates’s risk case with distinct arguments that relying on AI for defense makes an off switch unrealistic and that company restraint cannot work without governments and China; its misuse, open-model, and jobs arguments largely repeat his Ezra Klein interview, and its timelines are confident, unquantified forecasts.',
+    },
     244: {
       tier: 'useful',
       reason:

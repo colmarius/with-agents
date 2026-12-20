@@ -1,5 +1,56 @@
 [
   {
+    "id": 250,
+    "addedDate": "2026-12-20",
+    "primarySection": "concepts-capabilities",
+    "title": "The paradox at the heart of AI and science | Terence Tao",
+    "subtitle": "Terence Tao on AI's breadth versus human depth, proof indigestion, undisclosed success rates, and what science may lose",
+    "url": "https://www.youtube.com/watch?v=svl_1upFpQo",
+    "description": "UCLA mathematician Terence Tao argues that AI can speed up each step of science, such as generating and checking proofs, without making science advance, because understanding, explaining, and teaching results remain slow human work. He contrasts human depth with AI breadth, describes AI's progress on open math problems and the \"proof indigestion\" it causes, and warns about training the next generation of scientists. He notes that companies rarely disclose the cost or success rate behind AI results; his views on science's future are concerns and speculation.",
+    "type": "video",
+    "source": "Big Think Clips",
+    "date": "2026-09-03",
+    "duration": "30m 11s",
+    "topics": [
+      "models-evaluation",
+      "review-verification",
+      "collaboration-teams"
+    ]
+  },
+  {
+    "id": 249,
+    "addedDate": "2026-12-20",
+    "primarySection": "concepts-capabilities",
+    "title": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
+    "subtitle": "Demis Hassabis on verifiable domains, limits in experimental science, what AGI still lacks, and the AI race",
+    "url": "https://www.youtube.com/watch?v=G7MF3xXwti8",
+    "description": "Google DeepMind chair Demis Hassabis tells MIT President Sally Kornbluth why AI advances fastest in verifiable domains such as mathematics and coding, why the experimental sciences need labs in the loop, and which capabilities he thinks are missing before AGI. He also discusses misuse, misalignment, and race dynamics, the research he wants universities to do, and the bottlenecks facing Isomorphic Labs' drug discovery. His claims about DeepMind, Gemini, AlphaFold, and Isomorphic are first-party, and his impact estimates and timelines are forecasts.",
+    "type": "video",
+    "source": "McGovern Institute",
+    "date": "2026-12-08",
+    "duration": "48m 14s",
+    "topics": ["models-evaluation", "society-governance", "safety-permissions"]
+  },
+  {
+    "id": 248,
+    "addedDate": "2026-12-20",
+    "primarySection": "implications-risks",
+    "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
+    "subtitle": "Bill Gates on AI misuse, job losses, loss of control, and why governments must slow AI down",
+    "url": "https://www.youtube.com/watch?v=AMhMZsPBm-g",
+    "description": "Bill Gates tells an Economist interviewer that AI crossed thresholds for cyberattacks and bioterrorism with no government response, proposes that capable open-weight models run only on monitored platforms, and forecasts large white-collar job losses within a few years. He argues that relying on AI for defense makes an off switch unrealistic, that company restraint cannot work without governments and China, and that he would slow AI down. His timelines, risk rankings, and proposals are forecasts and views, and much of the misuse and jobs argument repeats his Ezra Klein interview.",
+    "type": "video",
+    "source": "The Economist",
+    "date": "2026-12-10",
+    "duration": "1h 7m 52s",
+    "topics": [
+      "society-governance",
+      "safety-permissions",
+      "business-adoption",
+      "open-source-ecosystem"
+    ]
+  },
+  {
     "id": 244,
     "addedDate": "2026-12-14",
     "primarySection": "concepts-capabilities",
