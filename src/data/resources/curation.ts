@@ -450,7 +450,7 @@ export const codingCuration = {
     35: {
       tier: 'essential',
       reason:
-        'Connects measurement, property-based testing and fault-injection workloads, bounded agent loops, risk-based and agent-run review with automated approval and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
+        'Connects measurement, property-based testing and fault-injection workloads, bounded agent loops, building product agents and testing them with evals, risk-based and agent-run review with automated approval and shadow-traffic verification, developer-platform feedback, spec-based verification and resilience, and engineering leadership; company and vendor reports are not controlled findings.',
     },
     74: {
       tier: 'essential',

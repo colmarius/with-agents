@@ -177,9 +177,9 @@ test('AI groups broad resources while preserving substantive coding cross-listin
 
 test('Pragmatic Engineer episodes reuse the collection without duplicate cards', () => {
   const episodes = [
-    ['design-engineering-maggie-appleton', 'KZSzF0KEFRg', 155, 9],
-    ['ai-skills-with-matt-pocock', '4DhcSPkEbwI', 149, 10],
-    ['building-codex-with-tibo-sottiaux', 'sLSTM9znQNs', 122, 11],
+    ['design-engineering-maggie-appleton', 'KZSzF0KEFRg', 155, 10],
+    ['ai-skills-with-matt-pocock', '4DhcSPkEbwI', 149, 11],
+    ['building-codex-with-tibo-sottiaux', 'sLSTM9znQNs', 122, 12],
   ] as const;
   for (const [slug, videoId, oldId, order] of episodes) {
     assert.ok(!resources.some(({ id }) => id === oldId));
