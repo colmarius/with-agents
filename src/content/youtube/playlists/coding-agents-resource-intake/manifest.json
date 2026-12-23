@@ -140,7 +140,7 @@
     {
       "videoId": "dJBOrDIm6T0",
       "position": 17,
-      "title": "Netlify CTO on future of agentic coding | Dana Lawson",
+      "title": "Don't just add AI agents rebuild your entire workflow | Dana Lawson (Netlify)",
       "publishedAt": "2026-10-22T19:22:06Z",
       "privacyStatus": "public",
       "available": true
@@ -290,66 +290,58 @@
       "available": true
     },
     {
-      "videoId": "PKujuU-hPto",
-      "position": 36,
-      "title": "Raising an Agent - How to Spin Out Your Company (Season 2, Episode 9)",
-      "publishedAt": "2026-12-09T11:30:28Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
-      "videoId": "f2myfCwnxg4",
-      "position": 37,
-      "title": "State of Agentic Coding #13 with David, Armin, and Ben",
-      "publishedAt": "2026-12-10T14:13:22Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
-      "videoId": "7mBQknCnovM",
-      "position": 38,
-      "title": "312 - Understanding Pi Durable with Mario & Armin of Earendil",
-      "publishedAt": "2026-10-20T04:41:13Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
       "videoId": "w0oOxs0WKNk",
-      "position": 39,
+      "position": 36,
       "title": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify",
       "publishedAt": "2026-11-22T13:00:05Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "s0Pu4pS1v-I",
+      "videoId": "qHrXR1KYVjg",
+      "position": 37,
+      "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+      "publishedAt": "2026-12-14T14:00:08Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "AabK-NTWK5s",
+      "position": 38,
+      "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+      "publishedAt": "2026-12-13T13:00:16Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "G7MF3xXwti8",
+      "position": 39,
+      "title": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
+      "publishedAt": "2026-12-08T17:57:52Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "TtOoLanFzGw",
       "position": 40,
-      "title": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
-      "publishedAt": "2026-12-10T13:48:31Z",
+      "title": "Why AI Has DHH Working 16-Hour Days",
+      "publishedAt": "2026-11-20T15:39:04Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "kdAD7Wh9L-M",
+      "videoId": "AMhMZsPBm-g",
       "position": 41,
-      "title": "When your first love is an AI | Yuval Noah Harari",
-      "publishedAt": "2026-12-12T03:38:58Z",
+      "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
+      "publishedAt": "2026-12-10T21:11:29Z",
       "privacyStatus": "public",
       "available": true
     },
     {
-      "videoId": "0NE89Nzfk20",
+      "videoId": "svl_1upFpQo",
       "position": 42,
-      "title": "Software engineering after code becomes cheap with Satya Nadella",
-      "publishedAt": "2026-11-16T13:26:00Z",
-      "privacyStatus": "public",
-      "available": true
-    },
-    {
-      "videoId": "otF2zoef_b4",
-      "position": 43,
-      "title": "How to review AI-generated code (6-Step Guide)",
-      "publishedAt": "2026-12-12T20:00:27Z",
+      "title": "The paradox at the heart of AI and science | Terence Tao",
+      "publishedAt": "2026-09-03T13:00:18Z",
       "privacyStatus": "public",
       "available": true
     }

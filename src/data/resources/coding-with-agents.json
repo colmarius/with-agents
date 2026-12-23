@@ -1,6 +1,6 @@
 [
   {
-    "id": 245,
+    "id": 251,
     "addedDate": "2026-12-03",
     "primarySection": "agent-systems",
     "title": "Parallel Browser Automation with Isolated Browser Forks",
@@ -14,6 +14,57 @@
       "prompting-orchestration",
       "context-memory",
       "safety-permissions"
+    ]
+  },
+  {
+    "id": 247,
+    "addedDate": "2026-12-20",
+    "primarySection": "teams-ecosystem",
+    "title": "Why AI Has DHH Working 16-Hour Days",
+    "subtitle": "DHH on why Linux suits agents, building Omarchy entirely through agents, his token costs, and why perfectionism has him working 16 hours a day",
+    "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
+    "description": "DHH argues that what made Linux hard for people, terminal-heavy tools, config files, and detailed error messages, is what agents need, and describes Omarchy as built entirely through agents and changed by users through prompts. He explains his 16-hour days as a perfectionist finally able to fix every flaw, which he calls intoxicating and possibly harmful to his health and sleep, and covers his Claude subscription costs and why open-weight models matter. Omarchy figures and the community Lightroom rewrite are his own reports, and his forecasts, including Omarchy overtaking macOS, which he calls a delusion of grandeur, are speculative.",
+    "type": "video",
+    "source": "a16z",
+    "date": "2026-11-20",
+    "duration": "52m 15s",
+    "topics": ["tools-harnesses", "open-source-ecosystem", "business-adoption"]
+  },
+  {
+    "id": 246,
+    "addedDate": "2026-12-20",
+    "primarySection": "teams-ecosystem",
+    "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+    "subtitle": "DHH and Tobi Lütke on \"please do investigate\" prompting, 16-hour agent days, and engineers losing their gatekeeping role",
+    "url": "https://www.youtube.com/watch?v=AabK-NTWK5s",
+    "description": "David Senra hosts DHH and Tobi Lütke on why AI ends the Web 2.0 era. The coding-relevant parts are DHH's early-Rails \"please do investigate\" habit as a model for goal-level prompting, Lütke's \"a friend found a 10x speedup\" prompt, DHH's account of 16-hour days in an addictive idea-to-prompt loop, and both founders on engineers losing their gatekeeping role. Most of the conversation is Web 2.0 history, optimism, open-weight politics, and criticism of AI-risk culture; claims are anecdotes and opinions, and speakers are attributed from context in unlabeled captions.",
+    "type": "video",
+    "source": "David Senra",
+    "date": "2026-12-13",
+    "duration": "1h 29m 35s",
+    "topics": [
+      "prompting-orchestration",
+      "collaboration-teams",
+      "business-adoption",
+      "open-source-ecosystem"
+    ]
+  },
+  {
+    "id": 245,
+    "addedDate": "2026-12-20",
+    "primarySection": "reliability",
+    "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+    "subtitle": "Mitchell Hashimoto on when agent code can go unread, what his reviews still catch, an orchestrator-driven agent factory, and how terminals and PTYs work",
+    "url": "https://www.youtube.com/watch?v=qHrXR1KYVjg",
+    "description": "Mitchell Hashimoto, creator of Ghostty and founder of Superlogical, says he leaves agent-written code unread only when the specification is clear and a verification suite checks it, as with Rex's Swift bindings tested against reference terminals, and lists the errors his reviews of libghostty still catch. He describes an orchestrator agent that splits large tasks into a hundred or more reviewable commits, dispatches them across machines, and runs an adversarial review after he accepts each one, then explains how terminals, shells, and PTYs fit together and how Rex removes some of those layers. The workflow, Rex's user and bug figures, and Ghostty's doubled throughput are his first-party account from auto-generated captions.",
+    "type": "video",
+    "source": "Ryan Peterman",
+    "date": "2026-12-14",
+    "duration": "1h 13m 16s",
+    "topics": [
+      "review-verification",
+      "prompting-orchestration",
+      "tools-harnesses"
     ]
   },
   {
@@ -2208,12 +2259,12 @@
     "id": 35,
     "primarySection": "reliability",
     "title": "The Pragmatic Engineer — selected conversations",
-    "subtitle": "Twenty-six curated conversations on agent workflows, in-house agent platforms, software factories, software correctness, developer platforms, engineering leadership, resilient systems, and software quality",
+    "subtitle": "Twenty-seven curated conversations on agent workflows, building agents, in-house agent platforms, software factories, software correctness, developer platforms, engineering leadership, resilient systems, and software quality",
     "url": "https://www.youtube.com/playlist?list=PLzwJJv8h-iciW53inSOkQA4mkG8TuQAUh",
-    "description": "A manually reviewed selection of Pragmatic Engineer conversations with Rahul Sengottuvelu and Veeral Patel, Katelyn Lesse, Harjot Gill, Satya Nadella, Sean Allen, Will Larson, Uday Kiran Medisetty, Sam Newman, Maggie Appleton, Matt Pocock, Tibo Sottiaux, Martin Fowler, Dex Horthy, Boris Cherny, Mario Zechner and Armin Ronacher, Laura Tacho, Hillel Wayne, Mitchell Hashimoto, Kent Beck, Peter Steinberger, Grady Booch, Steve Yegge, DHH, Dax Raad, Charity Majors, and Addy Osmani. Topics include software factories and risk-based review, background coding agents, agent-to-agent code review and automated approval, AI-spend routing at Ramp, software correctness and fault-injection test workloads, engineering management and careers, developer platforms, resilient distributed systems, design prototyping, reusable skills, agent workflows, context and harness design, TDD and verification, architecture, measurement, accountability, and open-source governance. Practitioner observations, product-team and vendor claims, and forecasts are not controlled findings.",
+    "description": "A manually reviewed selection of Pragmatic Engineer conversations with Angie Jones, Rahul Sengottuvelu and Veeral Patel, Katelyn Lesse, Harjot Gill, Satya Nadella, Sean Allen, Will Larson, Uday Kiran Medisetty, Sam Newman, Maggie Appleton, Matt Pocock, Tibo Sottiaux, Martin Fowler, Dex Horthy, Boris Cherny, Mario Zechner and Armin Ronacher, Laura Tacho, Hillel Wayne, Mitchell Hashimoto, Kent Beck, Peter Steinberger, Grady Booch, Steve Yegge, DHH, Dax Raad, Charity Majors, and Addy Osmani. Topics include building your own agents with evals and agent-security risks, software factories and risk-based review, background coding agents, agent-to-agent code review and automated approval, AI-spend routing at Ramp, software correctness and fault-injection test workloads, engineering management and careers, developer platforms, resilient distributed systems, design prototyping, reusable skills, agent workflows, context and harness design, TDD and verification, architecture, measurement, accountability, and open-source governance. Practitioner observations, product-team and vendor claims, and forecasts are not controlled findings.",
     "type": "playlist",
     "source": "The Pragmatic Engineer",
-    "date": "2026-12-02",
+    "date": "2026-12-16",
     "topics": [
       "prompting-orchestration",
       "collaboration-teams",

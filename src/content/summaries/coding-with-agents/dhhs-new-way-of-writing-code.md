@@ -4,7 +4,7 @@ title: "DHH’s new way of writing code"
 resourceId: 35
 date: "2026-04-08"
 collection: "pragmatic-engineer-selected-conversations"
-order: 23
+order: 24
 videoId: "JiWgKRgdgpI"
 ---
 

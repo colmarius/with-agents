@@ -4,7 +4,7 @@ title: "How Ramp builds with AI"
 resourceId: 35
 date: "2026-12-02"
 collection: "pragmatic-engineer-selected-conversations"
-order: 1
+order: 2
 videoId: "wFj0jbgSJmU"
 ---
 
