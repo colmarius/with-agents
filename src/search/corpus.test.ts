@@ -163,14 +163,14 @@ test('built corpus covers source-owned summaries, metadata, ranking and catalog 
   );
   assert.equal(
     implications.querySelectorAll('div.scroll-mt-24[id^="resource-"]').length,
-    23,
+    25,
   );
   const { document: allAI } = parseHTML(
     readFileSync('dist/resources/ai/index.html', 'utf8'),
   );
   assert.equal(
     allAI.querySelectorAll('div.scroll-mt-24[id^="resource-"]').length,
-    50,
+    52,
   );
   for (const document of [implications, allAI]) {
     assert.deepEqual(
@@ -204,7 +204,7 @@ test('built corpus covers source-owned summaries, metadata, ranking and catalog 
   );
   assert.equal(
     harariSelection.querySelectorAll('a[href^="/summaries/"]').length,
-    5,
+    6,
   );
   for (const [id, slug, videoId, publisher] of [
     [243, 'when-your-first-love-is-an-ai', 'kdAD7Wh9L-M', 'Yuval Noah Harari'],

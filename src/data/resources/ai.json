@@ -1,5 +1,33 @@
 [
   {
+    "id": 258,
+    "addedDate": "2026-12-28",
+    "primarySection": "implications-risks",
+    "title": "The collapse of shared reality | Yuval Noah Harari, Maria Ressa & Carole Cadwalladr",
+    "subtitle": "Maria Ressa and Yuval Noah Harari on engineered polarization, platform impunity, truth versus engagement, and loss of control",
+    "url": "https://www.youtube.com/watch?v=tjshS_GETjw",
+    "description": "Nobel laureate Maria Ressa and Yuval Noah Harari, moderated by Carole Cadwalladr, discuss how engagement-driven platforms and chatbots fracture shared reality and why no technology company has been held accountable. Harari argues that truth has no easy training signal, that losing control to AI would be worse than fascism, and that refusing data is not enough when compute is concentrated; Ressa draws on the attacks and criminal charges she faced in the Philippines and outlines her book's citizen actions. Ressa names some sources for her statistics but does not show them, speakers are inferred from unlabeled captions, and both speakers' forecasts are arguments rather than findings.",
+    "type": "video",
+    "source": "Yuval Noah Harari",
+    "date": "2026-12-15",
+    "duration": "41m 1s",
+    "topics": ["information-trust", "society-governance", "safety-permissions"]
+  },
+  {
+    "id": 257,
+    "addedDate": "2026-12-28",
+    "primarySection": "implications-risks",
+    "title": "Meditation, reality & AI | Yuval Noah Harari",
+    "subtitle": "The AI trust paradox, AI leaders' motives, collective dementia, and AI as a meditation teacher",
+    "url": "https://www.youtube.com/watch?v=5snuZNHUkDw",
+    "description": "Yuval Noah Harari and mindfulness teacher Simon Whitesman discuss AI as an alien agent, the trust paradox of AI leaders who distrust their competitors but expect to trust superintelligence, and Harari's fear of a collective dementia in which humans lose touch with reality. Harari also weighs AI as a meditation teacher that knows the texts but cannot suffer. These are Harari's arguments, forecasts, and interpretations of AI leaders' motives; much of the hour concerns meditation practice for a mindfulness audience and repeats points from his other talks.",
+    "type": "video",
+    "source": "Yuval Noah Harari",
+    "date": "2026-12-23",
+    "duration": "1h 8m 25s",
+    "topics": ["society-governance", "information-trust", "safety-permissions"]
+  },
+  {
     "id": 250,
     "addedDate": "2026-12-20",
     "primarySection": "concepts-capabilities",

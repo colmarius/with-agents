@@ -1,5 +1,105 @@
 [
   {
+    "id": 256,
+    "addedDate": "2026-12-28",
+    "primarySection": "agent-systems",
+    "title": "Why I Use Pi and T3 Code Instead of Hermes",
+    "subtitle": "0xSero on choosing Pi and T3 Code by cost and simplicity, avoiding token-hungry bots and memory systems, and keeping small models out of production code",
+    "url": "https://www.youtube.com/watch?v=ofQWyI0RL-4",
+    "description": "0xSero answers viewer questions about their setup: Pi as the coding agent because it is simple and cheap, T3 Code as the interface, and no self-improving harnesses, always-on bots, or memory systems that load context agents do not need. Short answers cover keeping small models away from production code, not reading AI-generated code, and learning by having agents write explainers. These are one practitioner's preferences in a 10-minute clip; the chart comparing Pi with fx and other agents has no stated source or method.",
+    "type": "video",
+    "source": "0xSero",
+    "date": "2026-12-27",
+    "duration": "10m 17s",
+    "topics": ["tools-harnesses", "context-memory", "models-evaluation"]
+  },
+  {
+    "id": 255,
+    "addedDate": "2026-12-28",
+    "primarySection": "reliability",
+    "title": "Inside the No AI Slop Manifesto (with author Philip Kiely)",
+    "subtitle": "The manifesto's editor on how it was assembled, review by outcome rather than process, and where he draws the line on AI-written work",
+    "url": "https://www.youtube.com/watch?v=ByHzex844NM",
+    "description": "A Google Cloud Tech production in which Tilde Thurium interviews Philip Kiely, editor of a manifesto against AI slop drafted at AI Engineer Code, about how it grew from a Claude draft and dozens of contributors and why \"unreviewed output isn't always bad\". Kiely argues that review depth should match the stakes and nature of the work, judged by outcome rather than process, and says he writes every word published under his name himself. The adoption figures are his own account, and the video closes with a promotion for Google's Modern Web Guidance.",
+    "type": "video",
+    "source": "Google Cloud Tech",
+    "date": "2026-12-27",
+    "duration": "14m 43s",
+    "topics": ["review-verification", "collaboration-teams"]
+  },
+  {
+    "id": 254,
+    "addedDate": "2026-12-28",
+    "primarySection": "reliability",
+    "title": "Software factories, the future of engineering, and mindset with Lauren Tan",
+    "subtitle": "Lauren Tan and Matt Palmer on a software factory as a trigger plus a loop, what skills and evals cost, and building the product before the factory",
+    "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k",
+    "description": "In a livestream on X, Lauren Tan, who works on Grok Bot at SpaceXSI, and her SpaceXSI colleague Matt Palmer define a software factory as an automated trigger that starts an agent loop and argue against automating a loop that still produces poor code. Tan explains her updated poteto pyramid, including why skill descriptions, AGENTS.md, evals, and human review are the costliest checks, how release fuzzing and property-based UI tests verify work, and when to add triggers; both advise building the product before the factory. Much of the technical material repeats her AI Engineer talk, the hosts promote their own products throughout, and the long mindset discussion and cloud-agent habits are personal views from auto-generated captions.",
+    "type": "video",
+    "source": "Matt Palmer",
+    "date": "2026-12-11",
+    "duration": "1h 32m 41s",
+    "topics": [
+      "review-verification",
+      "prompting-orchestration",
+      "context-memory",
+      "tools-harnesses"
+    ]
+  },
+  {
+    "id": 253,
+    "addedDate": "2026-12-28",
+    "primarySection": "agent-systems",
+    "title": "Meet Pi Roam",
+    "subtitle": "A first-party introduction to a multiplayer, plugin-based agent workspace built on Pi Durable",
+    "url": "https://www.youtube.com/watch?v=X0r7XASi8yw",
+    "description": "Armin from Earendil demos Pi Roam, an open-source web application on Pi Durable where people join an agent session by link and share widgets, a drawing board, and structured data, with nearly every feature, tool, and integration supplied by a plugin. It shows inspectable session state, tools exposed through code mode, and per-item access controls for agents and participants. This is an early product introduction from the builders' own prepared instance: mechanisms are not explained in depth, and the browser-security risk of shared agent-generated interfaces raised in earlier Pi Durable talks is not addressed.",
+    "type": "video",
+    "source": "Pi",
+    "date": "2026-12-21",
+    "duration": "18m 44s",
+    "topics": [
+      "tools-harnesses",
+      "collaboration-teams",
+      "safety-permissions",
+      "open-source-ecosystem"
+    ]
+  },
+  {
+    "id": 252,
+    "addedDate": "2026-12-28",
+    "primarySection": "agent-systems",
+    "title": "Rex: The First Non-Terminal Blocks",
+    "subtitle": "A first-party demo of Rex blocks that draw like a terminal without a PTY, open each other through the server, and expose methods agents can call",
+    "url": "https://www.youtube.com/watch?v=0alUVbKHQbw",
+    "description": "A first-party product demo of Superlogical's Rex showing a filesystem browser, built as a plugin on a not-yet-public SDK, and a data viewer, both of which draw on a terminal-style grid with no PTY or shell. Blocks open each other through server-side file-type associations, and in one short example Claude calls a block's method to get the selected file instead of reading the screen. The blocks are experimental and preview-only, and every capability is shown once in the builder's own demo.",
+    "type": "video",
+    "source": "Mitchell Hashimoto",
+    "date": "2026-12-21",
+    "duration": "9m 53s",
+    "topics": ["tools-harnesses"]
+  },
+  {
+    "id": 251,
+    "addedDate": "2026-12-28",
+    "primarySection": "workflows",
+    "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+    "subtitle": "Boris Cherny and Katelyn Lesse on directing Claude through Projects, automated review, where multi-agent gains come from, harness evolution, and layered safety defenses",
+    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "description": "Claude Code lead Boris Cherny and Claude Platform Engineering lead Katelyn Lesse describe how Anthropic engineers now work: Claude writes all of Claude Code's code, automated systems review and approve changes, and Lesse's team specifies invariants instead of reading most code. They differ on where multi-agent gains come from, and Cherny explains how tools such as the agent and send-message tools entered the harness while prompts and RAG were removed and he stopped using plan mode. Code-volume, incident, productivity, Rust-migration, and prompt-injection figures are unverified first-party accounts, and the Rust figures differ from Lesse's Latent Space interview.",
+    "type": "video",
+    "source": "Lex Fridman",
+    "date": "2026-12-20",
+    "duration": "2h 33m 49s",
+    "topics": [
+      "prompting-orchestration",
+      "tools-harnesses",
+      "review-verification",
+      "collaboration-teams",
+      "safety-permissions"
+    ]
+  },
+  {
     "id": 247,
     "addedDate": "2026-12-20",
     "primarySection": "teams-ecosystem",

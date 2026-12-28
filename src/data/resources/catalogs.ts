@@ -197,7 +197,8 @@ const cloudSectionByResourceId = Object.fromEntries(
 );
 
 const securityResourceIds = [
-  98, 57, 100, 101, 102, 103, 105, 106, 177, 192, 194, 205, 228, 58, 104, 37,
+  98, 57, 100, 101, 102, 103, 105, 106, 177, 192, 194, 205, 228, 259, 58, 104,
+  37,
 ];
 
 const securitySectionByResourceId = {
@@ -240,7 +241,7 @@ const aiSections = [
       label: 'Yuval Noah Harari — selected talks & interviews',
       description:
         'An editorial selection of standalone talks and interviews on AI, trust, institutions, and human agency—not a single official playlist. These are Harari’s arguments and forecasts, with interviewer counterpoints, rather than independent findings. Some conversations also cover politics and history.',
-      resourceIds: [243, 128, 129, 130, 131],
+      resourceIds: [258, 243, 128, 129, 130, 131],
       discoveryLinks: [
         {
           label: 'Official video index',
@@ -274,10 +275,10 @@ const aiTopicOptions = [
 ] as const satisfies readonly ResourceTopicOption[];
 
 const aiResourceIds = [
-  250, 249, 248, 244, 231, 228, 227, 224, 223, 222, 220, 209, 199, 191, 183,
-  179, 176, 175, 173, 171, 164, 159, 158, 153, 152, 151, 150, 146, 127, 123,
-  121, 120, 108, 119, 110, 107, 111, 52, 49, 23, 33, 55, 73, 243, 128, 129, 130,
-  131, 134, 137,
+  258, 257, 250, 249, 248, 244, 231, 228, 227, 224, 223, 222, 220, 209, 199,
+  191, 183, 179, 176, 175, 173, 171, 164, 159, 158, 153, 152, 151, 150, 146,
+  127, 123, 121, 120, 108, 119, 110, 107, 111, 52, 49, 23, 33, 55, 73, 243, 128,
+  129, 130, 131, 134, 137,
 ];
 
 const aiSectionByResourceId = {
