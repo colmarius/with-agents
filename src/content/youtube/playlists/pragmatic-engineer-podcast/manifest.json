@@ -20,10 +20,10 @@
     {
       "videoId": "YHxMCw1ma0E",
       "position": 2,
-      "title": "Platform and product engineers should rotate",
-      "publishedAt": "2026-12-03T14:03:01Z",
-      "privacyStatus": "unlisted",
-      "available": true
+      "title": "Private video",
+      "privacyStatus": "private",
+      "available": false,
+      "unavailableReason": "private"
     },
     {
       "videoId": "wFj0jbgSJmU",

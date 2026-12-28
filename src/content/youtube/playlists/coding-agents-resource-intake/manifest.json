@@ -344,6 +344,94 @@
       "publishedAt": "2026-09-03T13:00:18Z",
       "privacyStatus": "public",
       "available": true
+    },
+    {
+      "videoId": "Ghu6Od2nCuA",
+      "position": 43,
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "publishedAt": "2026-12-20T21:24:17Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "OPCnNlEWd3o",
+      "position": 44,
+      "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+      "publishedAt": "2026-12-22T00:00:31Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "0alUVbKHQbw",
+      "position": 45,
+      "title": "Rex: The First Non-Terminal Blocks",
+      "publishedAt": "2026-12-21T22:27:54Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "X0r7XASi8yw",
+      "position": 46,
+      "title": "Meet Pi Roam",
+      "publishedAt": "2026-12-21T18:19:23Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "utTTa5vPlrw",
+      "position": 47,
+      "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards",
+      "publishedAt": "2026-12-22T15:00:09Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "5snuZNHUkDw",
+      "position": 48,
+      "title": "Meditation, reality & AI | Yuval Noah Harari",
+      "publishedAt": "2026-12-23T17:58:37Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "7_kbBlaCQ9k",
+      "position": 49,
+      "title": "Software factories, the future of engineering, and mindset with Lauren Tan",
+      "publishedAt": "2026-12-11T04:44:19Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "tjshS_GETjw",
+      "position": 50,
+      "title": "The collapse of shared reality | Yuval Noah Harari, Maria Ressa & Carole Cadwalladr",
+      "publishedAt": "2026-12-15T19:17:47Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "Pk8Ix_4xUWI",
+      "position": 51,
+      "title": "Ex-YC partner reveals what to build in 2027",
+      "publishedAt": "2026-12-27T16:02:49Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "ofQWyI0RL-4",
+      "position": 52,
+      "title": "Why I Use Pi and T3 Code Instead of Hermes",
+      "publishedAt": "2026-12-27T17:00:06Z",
+      "privacyStatus": "public",
+      "available": true
+    },
+    {
+      "videoId": "ByHzex844NM",
+      "position": 53,
+      "title": "Inside the No AI Slop Manifesto (with author Philip Kiely)",
+      "publishedAt": "2026-12-27T00:00:25Z",
+      "privacyStatus": "public",
+      "available": true
     }
   ]
 }
