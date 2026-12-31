@@ -1,5 +1,19 @@
 [
   {
+    "id": 259,
+    "addedDate": "2026-12-28",
+    "primarySection": "application-platform",
+    "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+    "subtitle": "Google's cyber-defense model, Fairwind restricted access, continuous scanning, and the limits of formal verification",
+    "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
+    "description": "Google launch conversation: Google DeepMind CISO John \"Four\" Flynn and Gemini security lead Raluca Ada Popa tell host Logan Kilpatrick how Gemini Titanium finds, validates, and patches vulnerabilities, who gets access through the Fairwind program, and why most teams should use agents such as CodeMender and Wiz Red Agent rather than the raw model. They argue that scanning must be repeated with each new model and explain why formal verification can prove only narrow security properties today. Vendor content: benchmark, Chrome, and researcher results are Google's unverified claims, and the advice promotes Google, Wiz, and Mandiant products.",
+    "type": "video",
+    "source": "Google for Developers",
+    "date": "2026-12-22",
+    "duration": "32m 24s",
+    "topics": ["application-security", "models-evaluation", "tools-harnesses"]
+  },
+  {
     "id": 228,
     "addedDate": "2026-11-30",
     "primarySection": "governance-compliance",

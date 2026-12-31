@@ -7,10 +7,40 @@ type CatalogCuration = Pick<
 
 export const codingCuration = {
   assessmentsByResourceId: {
-    251: {
+    260: {
       tier: 'useful',
       reason:
         'Explains why separate browser profiles can still write to the same service account and gives agents a concrete way to divide work and check results.',
+    },
+    256: {
+      tier: 'context',
+      reason:
+        'Records one practitioner’s reasons for choosing Pi and T3 Code and for avoiding token-hungry bots and memory systems, but it is a short clip of opinions in answer to viewer questions, with an unsourced cost chart, and resources 53, 10, and 51 explain Pi itself in far more depth.',
+    },
+    255: {
+      tier: 'context',
+      reason:
+        'Gives the manifesto editor’s account of how it was assembled and of matching review depth to the stakes and nature of the work, but it is a short vendor-produced interview whose substance largely repeats the manifesto coverage in resource 230 and the stakes-based review in resource 245.',
+    },
+    254: {
+      tier: 'context',
+      reason:
+        'Adds a token-cost argument for moving agent instructions into deterministic checks and a concrete test for when to automate an agent loop, but much of the technical content repeats resource 234, the hosts promote their employer’s products throughout, and about half of the 90-minute livestream is general mindset discussion.',
+    },
+    253: {
+      tier: 'context',
+      reason:
+        'A first look at the shared human-agent workspace the Pi Durable talks pointed toward, with plugins, inspectable session state, and per-item access controls; it is an early product introduction from a prepared instance that explains few mechanisms and does not address the browser-security question those talks raised.',
+    },
+    252: {
+      tier: 'context',
+      reason:
+        'Shows one mechanism worth knowing, an agent calling a block’s method for structured data instead of reading the terminal screen, but only once and briefly, in an experimental preview-only product whose SDK is not yet public.',
+    },
+    251: {
+      tier: 'useful',
+      reason:
+        'Pairs the Claude Code and Claude platform leads on a current workflow in which automated review replaces line-by-line reading, with a concrete history of which harness tools stayed and which were removed and a real difference over where multi-agent gains come from; nearly every figure is an unmeasured first-party claim, and long stretches are general or personal tangents.',
     },
     247: {
       tier: 'context',
@@ -1006,6 +1036,11 @@ export const cloudCuration = {
 
 export const securityCuration = {
   assessmentsByResourceId: {
+    259: {
+      tier: 'context',
+      reason:
+        'A frontier lab’s own account of restricted access to a defensive cyber model, rescanning with each new model, and why formal verification depends on complete specifications; all capability and testing figures are unverified Google claims, and the recommendations promote Google, Wiz, and Mandiant products.',
+    },
     228: {
       tier: 'useful',
       reason:
@@ -1127,6 +1162,16 @@ export const securityCuration = {
 
 export const aiCuration = {
   assessmentsByResourceId: {
+    258: {
+      tier: 'useful',
+      reason:
+        'Pairs a journalist’s firsthand account of platform-enabled attacks and impunity with Harari’s argument that truth, unlike engagement, has no easy training signal; Ressa’s statistics are uncited, speakers are inferred from unlabeled captions, and Harari’s trust-migration and political-choice points repeat other talks.',
+    },
+    257: {
+      tier: 'context',
+      reason:
+        'Adds Harari’s trust paradox and collective-dementia framing, plus an unusual discussion of AI as a meditation teacher; much of the hour is meditation practice, his claims about AI leaders’ motives are speculative, and his agent, chicken, and Zhuangzi arguments repeat other talks.',
+    },
     250: {
       tier: 'useful',
       reason:

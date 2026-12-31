@@ -1,6 +1,6 @@
 ---
 title: "Parallel Browser Automation with Isolated Browser Forks"
-resourceId: 251
+resourceId: 260
 date: "2026-11-05"
 ---
 
