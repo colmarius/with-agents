@@ -1,0 +1,35 @@
+---
+import type { ResolvedTrendSet } from '../../types/trends';
+import { formatCalendarDate } from '../../utils/calendar-date';
+
+type Props = { set: ResolvedTrendSet; headingId: string };
+const { set, headingId } = Astro.props;
+const linkClass =
+  'rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600';
+---
+
+<section aria-labelledby={headingId} class="max-w-3xl space-y-6" data-search-ignore>
+  <div class="space-y-3">
+    <p class="text-sm font-medium uppercase tracking-[0.2em] text-indigo-600">
+      {set.title} · updated {formatCalendarDate(set.updated)}
+    </p>
+    <h2 id={headingId} class="text-3xl font-light leading-snug text-gray-950 md:text-4xl">
+      {set.direction.thesis}
+    </h2>
+  </div>
+
+  <ol class="space-y-3 border-l-2 border-indigo-100 pl-5">
+    {set.direction.points.map((point) => (
+      <li class="leading-relaxed text-gray-700">
+        {point.statement}{' '}
+        <a href={point.patterns[0].href} class:list={[linkClass, 'whitespace-nowrap text-sm font-medium text-indigo-700']}>
+          Evidence →
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  <a href={set.href} class:list={[linkClass, 'inline-block font-medium text-indigo-700']}>
+    See all {set.patterns.length} trends and what changed this month →
+  </a>
+</section>

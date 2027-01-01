@@ -1,0 +1,30 @@
+---
+import type { TrendStatus } from '../../types/trends';
+
+type Props = { status: TrendStatus };
+const { status } = Astro.props;
+const styles: Record<TrendStatus, { label: string; className: string }> = {
+  growing: {
+    label: '↑ Growing',
+    className: 'border-emerald-200 bg-emerald-50 text-emerald-800',
+  },
+  steady: {
+    label: '→ Steady',
+    className: 'border-gray-200 bg-gray-50 text-gray-700',
+  },
+  contested: {
+    label: '± Contested',
+    className: 'border-amber-200 bg-amber-50 text-amber-800',
+  },
+};
+const { label, className } = styles[status];
+---
+
+<span
+  class:list={[
+    'inline-flex shrink-0 items-center whitespace-nowrap rounded-full border px-2.5 py-0.5 text-xs font-medium',
+    className,
+  ]}
+>
+  {label}
+</span>

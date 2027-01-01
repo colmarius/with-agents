@@ -1,10 +1,12 @@
 ---
+import TrendHighlights from '@components/trends/TrendHighlights.astro';
 import Layout from '@layouts/Layout.astro';
 import {
   getCatalogResources,
   getResourceCatalog,
 } from '../data/resources/catalogs';
 import { siteContexts } from '../data/site-contexts';
+import { loadTrendSet } from '../data/trends/load';
 
 const contexts = siteContexts.map((context) => {
   const catalog = getResourceCatalog(context.catalogSlug);
@@ -19,6 +21,9 @@ const contexts = siteContexts.map((context) => {
     resourceCount: getCatalogResources(catalog).length,
   };
 });
+const trendSets = (
+  await Promise.all(siteContexts.map((context) => loadTrendSet(context.slug)))
+).filter((set) => set !== undefined);
 ---
 
 <Layout
@@ -47,6 +52,10 @@ const contexts = siteContexts.map((context) => {
         <a href="/recent/" class="inline-block text-sm font-medium text-indigo-700 hover:underline">See what’s recently added →</a>
       </div>
     </section>
+
+    {trendSets.map((set) => (
+      <TrendHighlights set={set} headingId={`${set.context}-trends-heading`} />
+    ))}
 
     <section aria-labelledby="contexts-heading" class="space-y-6">
       <div class="space-y-3">

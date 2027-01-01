@@ -1,0 +1,26 @@
+---
+import type { ResolvedTrendEvidence } from '../../types/trends';
+import { formatCalendarDate } from '../../utils/calendar-date';
+
+type Props = { evidence: readonly ResolvedTrendEvidence[] };
+const { evidence } = Astro.props;
+---
+
+<ul class="space-y-5">
+  {evidence.map((item) => (
+    <li class="min-w-0">
+      <p class="leading-relaxed text-gray-700">{item.claim}</p>
+      <p class="mt-1.5 text-sm leading-relaxed">
+        <a
+          href={item.href}
+          class="rounded-sm font-medium text-indigo-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600"
+        >
+          {item.title} →
+        </a>
+      </p>
+      <p class="mt-1 text-xs text-gray-500" data-search-ignore>
+        {`Summary of a source from ${item.source}${item.addedDate ? `, added ${formatCalendarDate(item.addedDate)}` : ''}`}
+      </p>
+    </li>
+  ))}
+</ul>

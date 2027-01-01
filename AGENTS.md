@@ -26,6 +26,7 @@ Follow the README's Development checks after code or content changes: lint/forma
 - `/coding`, `/cloud`, `/security`, and `/ai` - context landing pages
 - `/[context]/posts` and `/[context]/posts/[slug]` - article index and articles
 - `/[context]/posts/[slug]/slides` - generated slides for each published post
+- `/[context]/trends` and `/[context]/trends/[pattern]` - trend index and one page per pattern, for contexts with a set in `src/data/trends/` (currently coding); the home and context pages lead with its direction
 - `/recent/` - additions across topics, with static topic filters and pagination
 - `/resources` - catalog index
 - `/resources/[topic]` and `/resources/[topic]/[section]` - catalog and section pages
@@ -84,6 +85,7 @@ Load `article-writing` when writing or refreshing public posts under `src/conten
 ### Task Routing and Review
 
 - Load `maintaining-youtube-library` for **refresh resources**, tracked playlist checks/sync, caption retries, adding playlists, collection placement, and **refresh/process coding-agent intake**. Follow the source-library contract; standalone videos use the content guide's transcript workflow.
+- Load `tracking-agentic-trends` for the monthly trend update. Trend claims cite summaries by ID in `src/data/trends/`; `npm test` and the build reject unknown IDs and evidence filed under the wrong `addedDate` month.
 - Consult Oracle when explicitly requested or when direct investigation leaves a specific, high-impact judgment unresolved—not as an automatic approval gate. An optional review offer is discretionary, not required closing boilerplate. If offering an optional follow-up review, wait for the user's agreement before running it. Dedicated source-library reviews remain mandatory where specified.
 
 ### Amp Resource Refresh

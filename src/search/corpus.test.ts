@@ -333,6 +333,7 @@ test('built corpus covers source-owned summaries, metadata, ranking and catalog 
       .map(({ url }) => url)
       .sort(),
     [
+      '/coding/trends/judgment-and-attention',
       '/summaries/coding-with-agents/antirez-when-code-is-no-longer-yours',
       '/summaries/coding-with-agents/dhh-future-of-programming-ai-agentic-engineering',
       '/summaries/coding-with-agents/dhh-omarchy-the-agent-os',

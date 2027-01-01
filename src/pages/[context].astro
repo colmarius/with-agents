@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import DotAgentsHighlight from '@components/DotAgentsHighlight.astro';
 import ScrollBackNav from '@components/ScrollBackNav.astro';
+import TrendHighlights from '@components/trends/TrendHighlights.astro';
 import Layout from '@layouts/Layout.astro';
 import { getFieldGuideListPath, getPostPath, isPublicListedPost } from '@utils';
 import type { GetStaticPaths } from 'astro';
@@ -10,6 +11,7 @@ import {
   getResourceCatalog,
 } from '../data/resources/catalogs';
 import { type SiteContext, siteContexts } from '../data/site-contexts';
+import { loadTrendSet } from '../data/trends/load';
 
 export const getStaticPaths = (() =>
   siteContexts.map((context) => ({
@@ -47,6 +49,7 @@ const featuredPosts = (context.featuredPostIds ?? []).map((postId) => {
   return post;
 });
 const fieldGuideListPath = getFieldGuideListPath(context.slug);
+const trendSet = await loadTrendSet(context.slug);
 ---
 
 <Layout
@@ -88,6 +91,8 @@ const fieldGuideListPath = getFieldGuideListPath(context.slug);
         )}
       </nav>
     </header>
+
+    {trendSet && <TrendHighlights set={trendSet} headingId="trends-heading" />}
 
     {featuredPosts.length > 0 && (
       <section aria-labelledby="field-guides-heading" class="space-y-7">

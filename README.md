@@ -106,6 +106,17 @@ date, draft creation, source date, or latest edit. Store the date directly on th
 owner; initial-import entries retain their import day. The build rejects eligible
 additions without an owner date and requires no Git access.
 
+## Trends
+
+`/coding/trends` opens with an opinionated direction, what the latest update
+changed, and one line per pattern with its status (growing, steady, or
+contested). Each pattern has its own page with a month-by-month timeline, the
+evidence against it, and a link from every claim to its summary. The home page
+and the context page lead with the direction. The data lives in `src/data/trends/`.
+Every claim cites a summary ID, and timeline evidence must have an `addedDate`
+in the month it is filed under; the build and `npm test` fail otherwise. Update
+it monthly with the `tracking-agentic-trends` skill.
+
 ## Resource catalogs
 
 The AI context at `/ai` leads to `/resources/ai`, grouped into Concepts &

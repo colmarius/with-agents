@@ -1,0 +1,126 @@
+---
+import ScrollBackNav from '@components/ScrollBackNav.astro';
+import TrendEvidenceList from '@components/trends/TrendEvidenceList.astro';
+import TrendStatusBadge from '@components/trends/TrendStatusBadge.astro';
+import Layout from '@layouts/Layout.astro';
+import type { GetStaticPaths } from 'astro';
+import { siteContexts } from '../../../data/site-contexts';
+import { formatTrendMonth } from '../../../data/trends';
+import { loadTrendSet } from '../../../data/trends/load';
+import type {
+  ResolvedTrendPattern,
+  ResolvedTrendSet,
+} from '../../../types/trends';
+import { formatCalendarDate } from '../../../utils/calendar-date';
+
+export const getStaticPaths = (async () => {
+  const sets = await Promise.all(
+    siteContexts.map((context) => loadTrendSet(context.slug)),
+  );
+  return sets.flatMap((set) =>
+    (set?.patterns ?? []).map((pattern) => ({
+      params: { context: set?.context, pattern: pattern.slug },
+      props: { set: set as ResolvedTrendSet, pattern },
+    })),
+  );
+}) satisfies GetStaticPaths;
+
+type Props = { set: ResolvedTrendSet; pattern: ResolvedTrendPattern };
+
+const { set, pattern } = Astro.props;
+const firstMonth = pattern.timeline[0].month;
+// Show quiet months too, so a gap in the evidence stays visible.
+const months = set.months
+  .map(({ month }) => month)
+  .filter((month) => month >= firstMonth);
+const index = set.patterns.indexOf(pattern);
+const previous = set.patterns[index - 1];
+const next = set.patterns[index + 1];
+const linkClass =
+  'rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600';
+---
+
+<Layout
+  title={`${pattern.title} – ${set.title} – With Agents`}
+  description={pattern.summary}
+  canonicalPath={pattern.href}
+  ogType="article"
+>
+  <article class="mx-auto max-w-4xl" data-search-body data-search-title={pattern.title} data-search-parent={set.title}>
+    <header class="space-y-6 pb-10">
+      <ScrollBackNav href={set.href} label={`All ${set.title.toLowerCase()}`} />
+      <p class="flex flex-wrap items-center gap-3 text-sm font-medium uppercase tracking-[0.25em] text-indigo-600" data-search-ignore>
+        Pattern {index + 1} of {set.patterns.length}
+        <span class="normal-case tracking-normal"><TrendStatusBadge status={pattern.status} /></span>
+      </p>
+      <h1 class="text-4xl font-light leading-tight text-gray-950 md:text-5xl">
+        {pattern.title}
+      </h1>
+      <p class="text-xl font-light leading-relaxed text-gray-600">
+        {pattern.summary}
+      </p>
+      <p class="text-sm leading-relaxed text-gray-500" data-search-ignore>
+        Tracked since {formatTrendMonth(firstMonth)} · {pattern.sourceCount} sources ·
+        updated {formatCalendarDate(set.updated)}. A month is when a source
+        joined this library, not when the practice began.
+      </p>
+    </header>
+
+    <h2 class="sr-only">Timeline</h2>
+    {months.map((month) => {
+      const entry = pattern.timeline.find((item) => item.month === month);
+      return (
+        <section id={month} aria-labelledby={`${month}-heading`} class="grid scroll-mt-24 gap-4 border-t border-gray-200 py-8 md:grid-cols-[145px_1fr] md:gap-8">
+          <p class="text-sm font-medium text-gray-900">
+            <time datetime={month}>{formatTrendMonth(month)}</time>
+          </p>
+          <div class="min-w-0 border-l-2 border-indigo-100 pl-5 sm:pl-7">
+            {entry ? (
+              <>
+                <h3 id={`${month}-heading`} class="mb-5 text-2xl font-light leading-snug text-gray-950">
+                  {entry.headline}
+                </h3>
+                <TrendEvidenceList evidence={entry.evidence} />
+              </>
+            ) : (
+              <h3 id={`${month}-heading`} class="text-base text-gray-500" data-search-ignore>
+                No new evidence joined the library this month.
+              </h3>
+            )}
+          </div>
+        </section>
+      );
+    })}
+
+    <section aria-labelledby="counter-signals-heading" class="mt-4 rounded-2xl border border-gray-200 bg-gray-50 p-6 md:p-8">
+      <p class="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-600" data-search-ignore>
+        Counter-signals
+      </p>
+      <h2 id="counter-signals-heading" class="mb-6 text-2xl font-light text-gray-900">
+        Evidence against this pattern
+      </h2>
+      {pattern.counterSignals.length > 0 ? (
+        <TrendEvidenceList evidence={pattern.counterSignals} />
+      ) : (
+        <p class="leading-relaxed text-gray-600">
+          No source in the library argues against this pattern yet.
+        </p>
+      )}
+    </section>
+
+    <nav aria-label="Other patterns" class="mt-10 grid gap-4 border-t border-gray-200 pt-8 sm:grid-cols-2" data-search-ignore>
+      {previous ? (
+        <a href={previous.href} class:list={[linkClass, 'text-gray-700 hover:text-indigo-700']}>
+          <span class="block text-xs uppercase tracking-wider text-gray-500">Previous pattern</span>
+          ← {previous.title}
+        </a>
+      ) : <span />}
+      {next && (
+        <a href={next.href} class:list={[linkClass, 'text-gray-700 hover:text-indigo-700 sm:text-right']}>
+          <span class="block text-xs uppercase tracking-wider text-gray-500">Next pattern</span>
+          {next.title} →
+        </a>
+      )}
+    </nav>
+  </article>
+</Layout>
